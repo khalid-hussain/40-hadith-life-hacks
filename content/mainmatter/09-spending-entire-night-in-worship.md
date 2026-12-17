@@ -1,0 +1,58 @@
+
+# Ḥadīth 9 \| Get The Rewards of Spending The Entire Night In Worship**
+
+[حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ أَبِي عَمْرَةَ، قَالَ دَخَلَ عُثْمَانُ بْنُ عَفَّانَ الْمَسْجِدَ بَعْدَ صَلاَةِ
+الْمَغْرِبِ فَقَعَدَ وَحْدَهُ فَقَعَدْتُ إِلَيْهِ فَقَالَ يَا ابْنَ أَخِي سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه
+وسلم يَقُولُ ‏ \"‏ مَنْ صَلَّى الْعِشَاءَ فِي جَمَاعَةٍ فَكَأَنَّمَا قَامَ نِصْفَ اللَّيْلِ وَمَنْ صَلَّى الصُّبْحَ
+فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ ‏\"]{dir="rtl"}
+
+ʿAbd al-Raḥmān Ibn Abī ʿAmrah reported: ʿUthmān Ibn ʿAffān ([رضي الله
+عنه]{dir="rtl"}) entered the masjid after the evening prayer and sat
+alone. I sat with him and he said: O son of my brother I heard Allāh\'s
+Messenger [pbuh]{.hon} saying, "One who performs the ʿIshāʾ Ṣalāh in
+congregation, it is as if he has performed prayers for half of the
+night. And one who performs the Fajr Ṣalāh in congregation, it is as if
+he has performed prayers the whole night."
+
+**Source:** Ṣaḥiḥ Muslim, 656a
+
+## Supporting Narrations {.unnumbered}
+
+[وفي رواية الترمذي عَنْ عُثْمَانَ بْنِ عَفَّانَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه
+وسلم ‏ \"‏ مَنْ شَهِدَ الْعِشَاءَ فِي جَمَاعَةٍ كَانَ لَهُ قِيَامُ نِصْفِ لَيْلَةٍ وَمَنْ صَلَّى الْعِشَاءَ
+وَالْفَجْرَ فِي جَمَاعَةٍ كَانَ لَهُ كَقِيَامِ لَيْلَةٍ ‏\"]{dir="rtl"}
+
+[]{dir="ltr"}
+
+In another narration,ʿUthmān Ibn ʿAffān ([p-him]{.hon}) said
+that Allāh\'s Messenger [pbuh]{.hon} said, "Whoever attends ʿIshāʾ
+(Ṣalāh) in congregation, then he has (the reward as if he had) stood
+half of the night. And whoever prays ʿIshāʾ and Fajr in congregation,
+then he has (the reward as if he had) stood the entire night (in
+prayer)."
+
+**Source:** Jāmiʿ Al-Tirmidhī, 221
+
+**Grade:** Ṣaḥīḥ by Imām al-Tirmidhī
+
+Imām Ibn al-Qayyim [m-him]{.hon} commenting on this said,
+"Therefore, the one who prays these prayers in congregation has the
+reward of one who prayed the whole night. If this person prays these two
+prayers in congregation and also prays by night, he receives both the
+rewards of actually praying the night and the equivalent reward again.
+If this person prays those two prayers by himself but prays the night
+prayer, he will get the same reward as a person who had prayed in
+congregation but slept the night." \[al-Manār al-Munīf\]
+
+
+::: hadith
+عَنْ أَبِي هُرَيْرَةَ : أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ: «لَوْ يَعْلَمُ النَّاسُ مَا فِي النِّدَاءِ وَالصَّفِّ الْأَوَّلِ، ثُمَّ لَمْ يَجِدُوا إِلَّا أَنْ يَسْتَهِمُواْ عَلَيْهِ لَاسْتَهَمُواْ، وَلَوْ يَعْلَمُونَ مَا فِي التَّهْجِيرِ لَاسْتَبَقُواْ إِلَيْهِ، وَلَوْ يَعْلَمُونَ مَا فِي الْعَتَمَةِ وَالصُّبْحِ، لَأَتَوْهُمَا وَلَوْ حَبْوًا».
+
+Abū Hurayrah [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon}
+said, "If people knew the reward for the call to prayer and the first row, and
+they had no way but to draw lots for it, they would do so. If they knew the
+reward for offering the Zuhr prayer in its early time, they would race for it.
+And if they knew the reward for the ʿIshāʾ and Fajr prayers in congregation,
+they would attend them even if they had to crawl."[-@bukhari, vol. 1, pp.338--9,
+#615]
+:::

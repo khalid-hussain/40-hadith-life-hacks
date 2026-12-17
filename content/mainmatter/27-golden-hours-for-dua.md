@@ -1,0 +1,57 @@
+
+
+# Ḥadīth 27 \| The Golden Hours for Duʿā**
+
+[عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، عَنْ رَسُولِ اللَّهِ ﷺ أَنَّهُ قَالَ: \"يَوْمُ الْجُمُعَةِ ثِنْتَا عَشْرَةَ -
+يُرِيدُ سَاعَةً - لَا يُوجَدُ مُسْلِمٌ يَسْأَلُ اللَّهَ عَزَّ وَجَلَّ شَيْئًا إِلَّا آتَاهُ اللَّهُ عَزَّ وَجَلَّ،
+فَالْتَمِسُوهَا آخِرَ سَاعَةٍ بَعْدَ الْعَصْرِ.\"]{dir="rtl"}
+
+Jābir Ibn ʿAbdullāh [p-him]{.hon} narrated that the Prophet
+[pbuh]{.hon} said, "Friday is divided into twelve (hours). Amongst
+them, there is an hour in which a Muslim does not ask Allāh for anything
+but He gives it to him. So seek it in the last hour after the ʿAṣr
+prayer."
+
+**Source:** Sunan Abī Dāwūd, 1048
+
+**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
+
+Imām ‎Ibn al-Qayyim [m-him]{.hon} said, ‎\"Friday is the day of
+worship, its comparison to other days is like the comparison of the
+month of Ramaḍān to other months and the hour in it is like the Night of
+Decree in Ramaḍān.\" ‎\[Zād al-Maʿād, 1398\]
+
+**Supporting Narration**
+
+[عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: \"خَيْرُ يَوْمٍ طَلَعَتْ فِيهِ الشَّمْسُ يَوْمُ
+الْجُمُعَةِ، فِيهِ خُلِقَ آدَمُ، وَفِيهِ أُدْخِلَ الْجَنَّةَ، وَفِيهِ أُهْبِطَ مِنْهَا، وَفِيهِ سَاعَةٌ لَا
+يُوَافِقُهَا عَبْدٌ مُسْلِمٌ يُصَلِّي فَيَسْأَلُ اللَّهَ فِيهَا شَيْئًا إِلَّا أَعْطَاهُ إِيَّاهُ\". قَالَ أَبُو
+هُرَيْرَةَ: فَلَقِيتُ عَبْدَ اللَّهِ بْنَ سَلَامٍ، فَذَكَرْتُ لَهُ هَذَا الْحَدِيثَ، فَقَالَ: أَنَا أَعْلَمُ بِتِلْكَ
+السَّاعَةِ. فَقُلْتُ: أَخْبِرْنِي بِهَا وَلَا تَضَنَّنَّ بِهَا عَلَيَّ. قَالَ: هِيَ بَعْدَ الْعَصْرِ إِلَى أَنْ تَغْرُبَ
+الشَّمْسُ. فَقُلْتُ: كَيْفَ تَكُونُ بَعْدَ الْعَصْرِ وَقَدْ قَالَ رَسُولُ اللَّهِ ﷺ: \"لَا يُوَافِقُهَا عَبْدٌ
+مُسْلِمٌ وَهُوَ يُصَلِّي\"، وَتِلْكَ السَّاعَةُ لَا يُصَلَّى فِيهَا؟ فَقَالَ عَبْدُ اللَّهِ بْنُ سَلَامٍ: أَلَيْسَ
+قَدْ قَالَ رَسُولُ اللَّهِ ﷺ: \"مَنْ جَلَسَ مَجْلِسًا يَنْتَظِرُ الصَّلَاةَ فَهُوَ فِي صَلَاةٍ\"؟ قُلْتُ: بَلَى.
+قَالَ: فَهُوَ ذَاكَ.]{dir="rtl"}
+
+Abū Hurayrah ([p-him]{.hon}) narrated that the Messenger of
+Allāh [pbuh]{.hon} said, "The best day that the sun has risen upon is
+Friday. On it Ādam was created, on it he entered Jannah, and on it, he
+was sent down from it. And in it there is an hour in which the Muslim
+worshipper would not stand in prayer, asking Allāh for anything except
+that He would give it to him."
+
+Abū Hurayrah [p-him]{.hon} said, "I met ʿAbdullāh Ibn Salām,
+and I mentioned this hadith to him. He said, 'I am more knowledgeable
+about that hour.' So I said, 'Inform me about it, and do not keep any of
+it from me.' He said, 'It is after al-ʿAṣr until the sun has set.' I
+said, 'How can it be after al-ʿAṣr when Allāh\'s Messenger said, 'the
+Muslim worshipper would not stand in Salāh; And that is not a time
+during which prayer is performed?'
+
+So ʿAbdullāh Ibn Salām said, 'Didn\'t Allāh\'s Messenger say, 'Whoever
+sat in a gathering awaiting the Salāh then he is in Salāh?' I said, 'Of
+course.' He said, 'Then that is it.'"
+
+**Source:** Jāmiʿ Al-Tirmidhī, 491
+
+**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
