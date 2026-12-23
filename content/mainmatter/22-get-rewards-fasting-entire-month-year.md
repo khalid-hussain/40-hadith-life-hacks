@@ -10,17 +10,16 @@ as long as I live." Regarding this, Allāh's Messenger [pbuh]{.hon} asked me,
 "Are you the one who said, 'I will fast all day and pray all night for as long
 as I live.'?" I said, "Yes, I have said so."
 
-He said, "You cannot do that. So fast (sometimes) and do not fast (sometimes).
-Pray and sleep. Fast three days a month, for the reward of a good deed is
-multiplied by ten times, and so the fasting of three days a month equals the
-fasting of a year."
+He said, "You will not be able to do that. So fast (sometimes) and do not fast
+(sometimes). Pray and sleep. Fast three days a month, for the reward of a good
+deed is multiplied ten times, and thus this will equal the fasting of a year."
 
-I said, "O Allāh's Messenger [pbuh]{.hon}! I can do (fast) more than this." He
+I said, "O Allāh's Messenger [pbuh]{.hon}, I can do (fast) more than this." He
 said, "Fast on every third day." I said, "I can do (fast) more than that." He
-said, "Fast on alternate days and this was the fasting of Dāwūd which is the
-most moderate sort of fasting." I said, "O Allāh's Messenger [pbuh]{.hon}! I can
-do (fast) more than that." He said, "There is nothing better than
-that."[-@bukhari, vol. 3, pp. 280--1, #3418]
+said, "Fast every other day, and this was the fasting of Dāwūd which is the most
+moderate sort of fasting." I said, "O Allāh's Messenger [pbuh]{.hon}! I can do
+(fast) more than that." He said, "There is nothing better than it."[-@bukhari,
+vol. 3, pp. 280--1, #3418]
 :::
 
 [Note]{.smallcaps}: This teaches us that sticking to the Sunnah is the best form
@@ -33,7 +32,7 @@ of worship and the Sunnah is based on moderation and consistency.
 ‏\"‏ يَا أَبَا ذَرٍّ إِذَا صُمْتَ مِنَ الشَّهْرِ ثَلاَثَةَ أَيَّامٍ فَصُمْ ثَلاَثَ عَشْرَةَ وَأَرْبَعَ عَشْرَةَ وَخَمْسَ
 عَشْرَةَ ‏\"‏]{dir="rtl"}
 
-Abū Dharr ([p-him]{.hon}) reported that the Messenger of Allāh [pbuh]{.hon}
+Abū Dharr [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon}
 said, "If you want to observe fasting on three days in a month, then fast on the
 thirteenth, fourteenth, and fifteenth of the (lunar) month."
 

@@ -1,15 +1,15 @@
 
-# Ḥadīth 43 \| The Power of The Shahadah**
+# Ḥadīth 43 \| The Power of The Shahadah
 
 The Shahdah or the Two Testimonies of Faith: To affirm with the heart,
 the tongue, and to have firm faith that there is none worthy of worship
-in truth except Allāh, and that Mohammed [pbuh]{.hon} is the slave
+in truth except Allāh, and that Muhammad [pbuh]{.hon} is the slave
 and Messenger of Allāh.
 
 [عَنْ مُعَاذِ بْنِ جَبَلٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ كَانَ آخِرُ
 كَلاَمِهِ لاَ إِلَهَ إِلاَّ اللَّهُ دَخَلَ الْجَنَّةَ ‏\"‏ ‏.‏]{dir="rtl"}
 
-Mu'adh ibn Jabal ([p-him]{.hon}) reported that the Messenger
+Mu'adh ibn Jabal [p-him]{.hon} reported that the Messenger
 of Allāh [pbuh]{.hon} said, "Whoever's last words are,
 
 [لاَ إِلَهَ إِلاَّ اللَّهُ]{dir="rtl"}
@@ -20,59 +20,63 @@ of Allāh [pbuh]{.hon} said, "Whoever's last words are,
 Jannah."
 
 **Source:** Sunan Abī Dāwūd, 3116
-
 **Grade:** Ṣaḥīḥ by Shaykh al-Albānī
+
+
 
 ## Supporting Narrations {.unnumbered}
 
-[عَنْ عِتْبَانَ بْنَ مَالِكٍ الأَنْصَارِيَّ، ثُمَّ أَحَدَ بَنِي سَالِمٍ قَالَ غَدَا عَلَىَّ رَسُولُ اللَّهِ صلى
-الله عليه وسلم فَقَالَ ‏ \"‏ لَنْ يُوَافِيَ عَبْدٌ يَوْمَ الْقِيَامَةِ يَقُولُ لاَ إِلَهَ إِلاَّ اللَّهُ‏.‏
-يَبْتَغِي بِهِ وَجْهَ اللَّهِ، إِلاَّ حَرَّمَ اللَّهُ عَلَيْهِ النَّارَ ‏\"‏‏.‏]{dir="rtl"}
+::: hadith
+عَنْ عِتْبَانَ بْنِ مَالِكٍ الْأَنْصَارِيِّ، ثُمَّ أَحَدِ بَنِي سَالِمٍ قَالَ: غَدَا عَلَيَّ رَسُولُ اللهِ صلى الله عليه وسلم فَقَالَ: «لَنْ يُوَافِيَ عَبْدٌ يَوْمَ الْقِيَامَةِ يَقُولُ: لَا إِلَهَ إِلَّا اللهُ يَبْتَغِي بِهِ وَجْهَ اللهِ، إِلَّا حَرَّمَ اللهُ عَلَيْهِ النَّارَ».
 
-\`Utban bin Malik Al-Ansari who was one of the men of the tribe of Bani
-Salim narrated, "Allāh\'s Messenger [pbuh]{.hon} came to me and
-said, 'If anybody comes on the Day of Resurrection who has said, 'There
-is no deity worthy of worship except Allāh', sincerely, with the
-intention to win Allāh\'s Pleasure, Allāh will make the Hell-Fire
-forbidden for him.\"
+ʿUtban ibn Mālik al-Anṣārī, who was of the Banū Sālim tribe, narrated, "Allāh's
+Messenger [pbuh]{.hon} came to me and said, 'If anybody comes on the Day of
+Resurrection who has said, "There is no deity worthy of worship except Allāh,"
+sincerely, with the intention to win Allāh's Pleasure, Allāh will make the
+Hell-Fire forbidden for him.'"[-@bukhari, vol. 5, p. 417, #6423]
+:::
 
-**Source:** Saḥīḥ al-Bukhārī, 6423
 
-[عَنْ أَبِي هُرَيْرَةَ، أَنَّهُ قَالَ قِيلَ يَا رَسُولَ اللَّهِ، مَنْ أَسْعَدُ النَّاسِ بِشَفَاعَتِكَ يَوْمَ
-الْقِيَامَةِ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لَقَدْ ظَنَنْتُ يَا أَبَا هُرَيْرَةَ أَنْ لاَ
-يَسْأَلَنِي عَنْ هَذَا الْحَدِيثِ أَحَدٌ أَوَّلُ مِنْكَ، لِمَا رَأَيْتُ مِنْ حِرْصِكَ عَلَى الْحَدِيثِ، أَسْعَدُ
-النَّاسِ بِشَفَاعَتِي يَوْمَ الْقِيَامَةِ مَنْ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ، خَالِصًا مِنْ قَلْبِهِ أَوْ نَفْسِهِ
-‏\"‏‏.‏]{dir="rtl"}
 
-Abū Hurayrah [p-him]{.hon} narrated, I said, "O Allāh\'s
-Messenger [pbuh]{.hon}! Who will be the luckiest person, who will
-gain your intercession on the Day of Resurrection?" Allāh\'s Messenger
-[pbuh]{.hon} said, "O Abū Hurayrah! I have thought that none will
-ask me about it before you as I know your longing for the (learning of)
-Hadiths. The luckiest person who will have my intercession on the Day of
-Resurrection will be the one who said sincerely from the bottom of his
-heart 'There is no deity worthy of worship except Allāh.'"
+::: hadith
+عَنْ أَبِي هُرَيْرَةَ أَنَّهُ قَالَ: قِيلَ: يَا رَسُولَ اللهِ، مَنْ أَسْعَدُ النَّاسِ بِشَفَاعَتِكَ يَوْمَ الْقِيَامَةِ؟ قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: لَقَدْ ظَنَنْتُ يَا أَبَا هُرَيْرَةَ أَنْ لَا يَسْأَلَُنِي عَنْ هَذَا الْحَدِيثِ أَحَدٌ أَوَّلُ مِنْكَ؛ لِمَا رَأَيْتُ مِنْ حِرْصِكَ عَلَى الْحَدِيثِ، أَسْعَدُ النَّاسِ بِشَفَاعَتِي يَوْمَ الْقِيَامَةِ، مَنْ قَالَ لَا إِلَهَ إِلَّا اللهُ خَالِصًا مِنْ قَلْبِهِ أَوْ نَفْسِهِ».
 
-**Source:** Saḥīḥ al-Bukhārī, 99
+Abū Hurayrah [p-him]{.hon} reported that someone asked the Messenger of Allāh
+[pbuh]{.hon}, “O Messenger of Allāh, who will be the most blessed of people with
+your intercession on the Day of Resurrection?”
 
-[عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ يَخْرُجُ مِنَ النَّارِ مَنْ قَالَ لاَ إِلَهَ
-إِلاَّ اللَّهُ، وَفِي قَلْبِهِ وَزْنُ شَعِيرَةٍ مِنْ خَيْرٍ، وَيَخْرُجُ مِنَ النَّارِ مَنْ قَالَ لاَ إِلَهَ إِلاَّ
-اللَّهُ، وَفِي قَلْبِهِ وَزْنُ بُرَّةٍ مِنْ خَيْرٍ، وَيَخْرُجُ مِنَ النَّارِ مَنْ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ،
-وَفِي قَلْبِهِ وَزْنُ ذَرَّةٍ مِنْ خَيْرٍ ‏\"‏‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ قَالَ أَبَانُ حَدَّثَنَا قَتَادَةُ حَدَّثَنَا
-أَنَسٌ عَنِ النَّبِيِّ صلى الله عليه وسلم ‏\"‏ مِنْ إِيمَانٍ ‏\"‏‏.‏ مَكَانَ ‏\"‏ مِنْ خَيْرٍ
-‏\"‏‏.]{dir="rtl"}
+The Messenger of Allāh [pbuh]{.hon} replied, “I had thought, O Abū Hurayrah,
+that no one would ask me about this _ḥadīth_ before you, given how keenly I have
+seen you pursue knowledge of _ḥadīth_. The people most blessed with my
+intercession on the Day of Resurrection will be those who sincerely declare from
+their hearts---or their souls---that there is no god worthy of worship but
+Allāh.”[-@bukhari, vol. 1, p. 78, #99]
+:::
 
-Anas ([p-him]{.hon}) narrated that the Messenger of Allāh
-[pbuh]{.hon} said, "Whoever said 'None has the right to be worshipped
-but Allāh and has in his heart good (faith) equal to the weight of a
-barley grain will be taken out of Hell.' And whoever said, 'None has the
-right to be worshipped but Allāh and has in his heart good (faith) equal
-to the weight of a wheat grain will be taken out of Hell.' And whoever
-said, 'None has the right to be worshipped but Allāh and has in his
-heart good (faith) equal to the weight of an atom will be taken out of
-Hell.'"
+<!-- OLD TRANSLATION -->
+<!-- Abū Hurayrah [p-him]{.hon} narrated: it was said, "O Allāh's Messenger
+[pbuh]{.hon}, who will be the luckiest person, who will gain your intercession
+on the Day of Resurrection?" Allāh's Messenger [pbuh]{.hon} said, "O Abū
+Hurayrah, I thought that none will ask me about it before you as I know your
+longing for the (learning of) Ḥadīth. The luckiest person who will have my
+intercession on the Day of Resurrection will be the one who said sincerely from
+the bottom of his heart, 'There is no deity worthy of worship except Allāh.'" -->
 
-**Source:** Saḥīḥ al-Bukhārī. 44
+::: hadith
+عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ: «يَخْرُجُ مِنَ النَّارِ مَنْ قَالَ: لَا إِلَهَ إِلَّا اللهُ، وَفِي قَلْبِهِ وَزْنُ شَعِيرَةٍ مِنْ خَيْرٍ، وَيَخْرُجُ مِنَ النَّارِ مَنْ قَالَ: لَا إِلَهَ إِلَّا اللهُ، وَفِي قَلْبِهِ وَزْنُ بُرَّةٍ مِنْ خَيْرٍ، وَيَخْرُجُ مِنَ النَّارِ مَنْ قَالَ: لَا إِلَهَ إِلَّا اللهُ، وَفِي قَلْبِهِ وَزْنُ ذَرَّةٍ مِنْ خَيْرٍ».
+
+Anas [p-him]{.hon} narrated that the Messenger of Allāh [pbuh]{.hon} said,
+"Whoever says, 'None has the right to be worshipped but Allāh,' and has in his
+heart good (faith) equal to the weight of a barley grain will be taken out of
+Hell. And whoever says, 'None has the right to be worshipped but Allāh,' and has
+in his heart good (faith) equal to the weight of a wheat grain will be taken out
+of Hell. And whoever says, 'None has the right to be worshipped but Allāh,' and
+has in his heart good (faith) equal to the weight of an atom will be taken out
+of Hell."[-@bukhari, vol. 1, p. 40, #44]
+:::
+
+
+
 
 [عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: «إِنَّ اللَّهَ سَيُخَلِّصُ رَجُلًا مِنْ أُمَّتِي
 عَلَى رُءُوسِ الْخَلَائِقِ يَوْمَ الْقِيَامَةِ، فَيَنْشُرُ عَلَيْهِ تِسْعَةً وَتِسْعِينَ سِجِلًّا، كُلُّ سِجِلٍّ مِثْلُ مَدِّ
@@ -83,7 +87,7 @@ Hell.'"
 السِّجِلَّاتُ فِي كِفَّةٍ، وَالْبِطَاقَةُ فِي كِفَّةٍ، فَطَاشَتْ السِّجِلَّاتُ، وَثَقُلَتِ الْبِطَاقَةُ، فَلَا يَثْقُلُ
 مَعَ اسْمِ اللَّهِ شَيْءٌ.»]{dir="rtl"}
 
-ʿAbdullāh ibn ʿAmr ([p-him]{.hon}) reported that the
+ʿAbdullāh ibn ʿAmr [p-him]{.hon} reported that the
 Messenger of Allāh [pbuh]{.hon} said, "Allāh will bring forward a man
 from my Ummah before all of creation on the Day of Resurrection. He will
 spread out for him ninety-nine scrolls (of his sins), each scroll

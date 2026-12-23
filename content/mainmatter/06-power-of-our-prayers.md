@@ -1,5 +1,5 @@
 
-# Ḥadīth 6 \| The Power of Our Prayers**
+# Ḥadīth 6 \| The Power of Our Prayers
 
 ::: hadith
 عَنْ أَبِي هُرَيْرَةَ: أَنَّهُ سَمِعَ رَسُولَ اللهِ صلى الله عليه وسلم يَقُولُ: «أَرَأَيْتُمْ لَوْ أَنَّ نَهَرًا بِبَابِ أَحَدِكُمْ، يَغْتَسِلُ فِيهِ كُلَّ يَوْمٍ خَمْسًا، مَا تَقُولُ: ذَلِكَ يُبْقِي مِنْ دَرَنِهِ. قَالُوا: لَا يُبْقِي مِنْ دَرَنِهِ شَيْئًا، قَالَ: فَذَلِكَ مِثْلُ الصَّلَوَاتِ الْخَمْسِ، يَمْحُو اللهُ بِهِ الْخَطَايَا».
@@ -16,23 +16,17 @@ erases sins with them."[-@bukhari, vol. 1, pp. 298--9, #528]
 
 
 
-**Supporting Narration**
+## Supporting Narration
 
-[]{dir="ltr"}
+::: hadith
+عَنْ أَبِي هُرَيْرَةَ أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم كَانَ يَقُولُ: «الصَّلَوَاتُ الْخَمْسُ، وَالْجُمْعَةُ إِلَى الْجُمْعَةِ، وَرَمَضَانُ إِلَى رَمَضَانَ، مُكَفِّرَاتٌ مَا بَيْنَهُنَّ إِذَا اجْتَنَبَ الْكَبَائِرَ».
 
-[عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَقُولُ ‏ \"‏ الصَّلَوَاتُ
-الْخَمْسُ وَالْجُمُعَةُ إِلَى الْجُمُعَةِ وَرَمَضَانُ إِلَى رَمَضَانَ مُكَفِّرَاتٌ مَا بَيْنَهُنَّ إِذَا اجْتَنَبَ
-الْكَبَائِرَ \"‏.]{dir="rtl"}
-
-[]{dir="ltr"}
-
-Abū Hurayrah ([p-him]{.hon}) reported that the Messenger of
-Allāh [pbuh]{.hon} said, "The five (daily) prayers and from one Friday
-prayer to the (next) Friday prayer, and from Ramadan to Ramadan are
-expiations for the (sins) committed in between them, so long as one does
-not commit a major sin."
-
-**Source:** Ṣaḥīḥ Muslim, 233c
+Abū Hurayrah [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon}
+said, "The five (daily) prayers and from one Friday prayer to the (next) Friday
+prayer, and from Ramadan to Ramadan are expiations for the (sins) committed in
+between them, so long as one does not commit a major sin."[-@muslim, vol. 2, p.
+14, #222/2]
+:::
 
 
 

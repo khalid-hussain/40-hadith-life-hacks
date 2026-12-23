@@ -1,50 +1,46 @@
 
-# Ḥadīth 24 \| Fasting on the Day of \'Arafah and \'Ashura\'**
+# Ḥadīth 24 \| Fasting on the Day of ʿArafah and ʿĀshūrāʾ
 
-[عَنْ أَبِي قَتَادَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: \"صِيَامُ يَوْمِ عَرَفَةَ، أَحْتَسِبُ عَلَى اللَّهِ أَنْ
-يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ، وَالسَّنَةَ الَّتِي بَعْدَهُ. وَصِيَامُ يَوْمِ عَاشُورَاءَ، أَحْتَسِبُ عَلَى
-اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَه]{dir="rtl"}ُ.\"
+<!-- TODO Fix translation of the ff -->
 
-Abū Qatādah ([p-him]{.hon}) reported that the Messenger of
-Allāh [pbuh]{.hon} was asked about fasting the day of \'Arafah and he
-said, "It will expiate the sins of the previous and upcoming years."
+::: hadith
+عَنْ أَبِي قَتَادَةَ قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «...صِيَامُ يَوْمِ عَرَفَةَ أَحْتَسِبُ عَلَى اللهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ، وَالسَّنَةَ الَّتِي بَعْدَهُ، وَصِيَامُ يَوْمِ عَاشُورَاءَ أَحْتَسِبُ عَلَى اللهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ».
 
-Then, the Prophet was asked about fasting on the day of \'Ashura\', and
-he said, "It will expiate the sins of the past year."
+Abū Qatādah [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon} was
+asked about fasting the day of ʿArafah and he said, "It will expiate the sins of
+the previous and upcoming years."
 
-**Source:** Ṣaḥīḥ Muslim, 1162
+Then, the Prophet was asked about fasting on the day of ʿĀshūrāʾ, and he said,
+"It will expiate the sins of the past year."[-@muslim, vol. 3, pp. 373--4,
+#1184]
+:::
 
+<!-- NEW TRANSLATION -->
+<!-- Abū Qatādah reported that the Messenger of Allah ﷺ said, “Fasting on the Day of ʿArafah, I hope, will expiate the sins of the preceding year and the following year. Fasting on the Day of ʿĀshūrāʾ, I hope, will expiate the sins of the preceding year.” -->
 
 
 
 ## Supporting Narrations {.unnumbered}
 
 ::: hadith
+عَنِ ابْنِ عَبَّاسٍ رضي الله عنهما قَالَ: مَا رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم يَتَحَرَّى صِيَامَ يَوْمٍ فَضَّلَهُ عَلَى غَيْرِهِ إِلَّا هَذَا الْيَوْمَ، يَوْمَ عَاشُورَاءَ...
 
-
+ʿAbdullāh ibn ʿAbbās [p-two]{.hon} reported, "I never saw the Prophet
+[pbuh]{.hon} seeking to fast a day, giving it preference over another, except
+this day, the day of ʿĀshūrāʾ..."[-@bukhari, vol. 2, p. 245, #2006]
 :::
 
-[قَالَ عَبْدُ اللَّهِ بْنُ عَبَّاسٍ رضي الله عنهما: \"مَا رَأَيْتُ النَّبِيَّ ﷺ يَتَحَرَّى صِيَامَ يَوْمٍ
-يَفْضُلُهُ عَلَى غَيْرِهِ، إِلَّا هَذَا الْيَوْمَ، يَوْمَ عَاشُورَاءَ\...\"]{dir="rtl"}
-
-ʿAbdullāh ibn ʿAbbās [p-two]{.hon} reported: "I never saw the Prophet
-[pbuh]{.hon} seeking to fast a day, giving it preference over another, except
-this day, the day of ʿĀshūrāʾ..."
-
-**Source:** Ṣaḥīḥ al-Bukhārī, 2006
 
 
-[عَنْ عَائِشَةَ رضي الله عنها، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: \"مَا مِنْ يَوْمٍ أَكْثَرَ مِنْ أَنْ يُعْتِقَ
-اللَّهُ فِيهِ عَبْدًا مِنَ النَّارِ مِنْ يَوْمِ عَرَفَةَ، وَإِنَّهُ لَيَدْنُو، ثُمَّ يُبَاهِي بِهِمُ الْمَلَائِكَةَ،
-فَيَقُولُ: مَا أَرَادَ هَؤُلَاءِ؟\"]{dir="rtl"}
+::: hadith
+عَنْ عَائِشَةَ قَالَتْ: قَالَ رَسُولَ اللهِ صلى الله عليه وسلم: «مَا مِنْ يَوْمٍ أَكْثَرَ مِنْ أَنْ يُعْتِقَ اللهُ فِيهِ عَبْدًا مِنَ النَّارِ مِنْ يَوْمِ عَرَفَةَ، وَإِنَّهُ لَيَدْنُو، ثُمَّ يُبَاهِي بِهِمُ الْمَلَائِكَةَ، فَيَقُولُ: مَا أَرَادَ هَؤُلَاءِ».
 
-ʿĀʾishah [رضي الله عنها]{dir="rtl"} reported that the Messenger of Allāh
-[pbuh]{.hon} said, \"There is no day on which Allāh sets free more
-slaves from Hell than He does on the Day of ʿArafah. Indeed, He draws
-near, and then He boasts of them to the angels, saying: 'What do these
-people want?'\"
+ʿĀʾishah [p-her] reported that the Messenger of Allāh [pbuh]{.hon} said, "There
+is no day on which Allāh sets free more slaves from Hell than He does on the Day
+of ʿArafah. Indeed, He draws near, and then He boasts of them to the angels,
+saying, 'What do these people want?'"[-@muslim, vol. 3, p. 593, #1369]
+:::
 
-**Source:** Ṣaḥīḥ Muslim, 1348
 
 [عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ الْعَاصِ رضي الله عنهما، أَنَّ النَّبِيَّ ﷺ قَالَ: \"خَيْرُ
 الدُّعَاءِ دُعَاءُ يَوْمِ عَرَفَةَ، وَخَيْرُ مَا قُلْتُ أَنَا وَالنَّبِيُّونَ مِنْ قَبْلِي: لَا إِلَهَ إِلَّا اللَّهُ،
@@ -66,5 +62,4 @@ alone, having no partner or associate. His is the dominion, and to Him
 belongs all praise. He has power over all things; He is All-Capable.'\"
 
 **Source:** Jāmiʿ at-Tirmidhī, 3585
-
 **Grade**: Ḥasan by Shaykh al-Albānī

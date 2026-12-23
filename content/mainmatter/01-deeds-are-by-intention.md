@@ -1,5 +1,5 @@
 
-# Ḥadīth 1 \| The Ultimate Foundation**
+# Ḥadīth 1 \| The Ultimate Foundation
 
 ::: hadith
 عَنْ عُمَرَ بْنِ الْخَطَّابِ رضي الله عنه: قَالَ: سَمِعْتُ رَسُولَ اللهِ صلى الله عليه وسلم، يَقُولُ: «إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ».
@@ -67,17 +67,9 @@ In another narration, he said, "They share the reward with you."[-@bukhari, vol.
 :::
 
 
-[عَنْ أَبِي كَبْشَةَ الْأَنْمَارِيِّ رضي الله عنه، أَنَّ النَّبِيَّ ﷺ قَالَ: \"ثَلَاثَةٌ أُقْسِمُ عَلَيْهِنَّ،
-وَأُحَدِّثُكُمْ حَدِيثًا فَاحْفَظُوهُ: مَا نَقَصَ مَالُ عَبْدٍ مِنْ صَدَقَةٍ، وَمَا ظُلِمَ عَبْدٌ مَظْلِمَةً فَصَبَرَ
-عَلَيْهَا إِلَّا زَادَهُ اللَّهُ عِزًّا، وَمَا فَتَحَ عَبْدٌ بَابَ مَسْأَلَةٍ إِلَّا فَتَحَ اللَّهُ عَلَيْهِ بَابَ
-فَقْرٍ - أَوْ كَلِمَةً نَحْوَهَا - وَأُحَدِّثُكُمْ حَدِيثًا فَاحْفَظُوهُ: إِنَّمَا الدُّنْيَا لِأَرْبَعَةِ نَفَرٍ: عَبْدٍ
-رَزَقَهُ اللَّهُ مَالًا وَعِلْمًا فَهُوَ يَتَّقِي فِيهِ رَبَّهُ، وَيَصِلُ فِيهِ رَحِمَهُ، وَيَعْلَمُ لِلَّهِ فِيهِ حَقًّا،
-فَهَذَا بِأَفْضَلِ الْمَنَازِلِ، وَعَبْدٍ رَزَقَهُ اللَّهُ عِلْمًا وَلَمْ يَرْزُقْهُ مَالًا، فَهُوَ صَادِقُ النِّيَّةِ،
-يَقُولُ: لَوْ أَنَّ لِي مَالًا لَعَمِلْتُ فِيهِ بِعَمَلِ فُلَانٍ، فَهُوَ بِنِيَّتِهِ، فَأَجْرُهُمَا سَوَاءٌ، وَعَبْدٍ
-رَزَقَهُ اللَّهُ مَالًا وَلَمْ يَرْزُقْهُ عِلْمًا، فَهُوَ يَخْبِطُ فِي مَالِهِ بِغَيْرِ عِلْمٍ، لَا يَتَّقِي فِيهِ
-رَبَّهُ، وَلَا يَصِلُ فِيهِ رَحِمَهُ، وَلَا يَعْلَمُ لِلَّهِ فِيهِ حَقًّا، فَهَذَا بِأَخْبَثِ الْمَنَازِلِ، وَعَبْدٍ لَمْ
-يَرْزُقْهُ اللَّهُ مَالًا وَلَا عِلْمًا، فَهُوَ يَقُولُ: لَوْ أَنَّ لِي مَالًا لَعَمِلْتُ فِيهِ بِعَمَلِ فُلَانٍ،
-فَهُوَ بِنِيَّتِهِ، فَوِزْرُهُمَا سَوَاءٌ.\"]{dir="rtl"}
+
+::: hadith
+عَنْ أَبِي كَبْشَةَ الأَنْمَارِيِّ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ: «ثَلَاثَةٌ أُقْسِمُ عَلَيْهِنَّ وَأُحَدِّثُكُمْ حَدِيثًا فَاحْفَظُوهُ» قَالَ: «مَا نَقَصَ مَالُ عَبْدٍ مِنْ صَدَقَةٍ، وَلَا ظُلِمَ عَبْدٌ مَظْلِمَةً فَصَبَرَ عَلَيْهَا إِلَّا زَادَهُ اللَّهُ عِزًّا، وَلَا فَتَحَ عَبْدٌ بَابَ مَسْأَلَةٍ إِلَّا فَتَحَ اللَّهُ عَلَيْهِ بَابَ فَقْرٍ أَوْ كَلِمَةً نَحْوَهَا وَأُحَدِّثُكُمْ حَدِيثًا فَاحْفَظُوهُ»، قَالَ: «إِنَّمَا الدُّنْيَا لِأَرْبَعَةِ نَفَرٍ، عَبْدٍ رَزَقَهُ اللَّهُ مَالًا وَعِلْمًا فَهُوَ يَتَّقِي فِيهِ رَبَّهُ، وَيَصِلُ فِيهِ رَحِمَهُ، وَيَعْلَمُ لِلَّهِ فِيهِ حَقًّا، فَهَذَا بِأَفْضَلِ المَنَازِلِ، وَعَبْدٍ رَزَقَهُ اللَّهُ عِلْمًا وَلَمْ يَرْزُقْهُ مَالًا فَهُوَ صَادِقُ النِّيَّةِ يَقُولُ: لَوْ أَنَّ لِي مَالًا لَعَمِلْتُ بِعَمَلِ فُلَانٍ فَهُوَ بِنِيَّتِهِ فَأَجْرُهُمَا سَوَاءٌ، وَعَبْدٍ رَزَقَهُ اللَّهُ مَالًا وَلَمْ يَرْزُقْهُ عِلْمًا، فَهُوَ يَخْبِطُ فِي مَالِهِ بِغَيْرِ عِلْمٍ لَا يَتَّقِي فِيهِ رَبَّهُ، وَلَا يَصِلُ فِيهِ رَحِمَهُ، وَلَا يَعْلَمُ لِلَّهِ فِيهِ حَقًّا، فَهَذَا بِأَخْبَثِ المَنَازِلِ، وَعَبْدٍ لَمْ يَرْزُقْهُ اللَّهُ مَالًا وَلَا عِلْمًا فَهُوَ يَقُولُ: لَوْ أَنَّ لِي مَالًا لَعَمِلْتُ فِيهِ بِعَمَلِ فُلَانٍ فَهُوَ بِنِيَّتِهِ فَوِزْرُهُمَا سَوَاءٌ».
 
 Abū Kabshah al-Anmārī [p-him]{.hon} reported that the Prophet [pbuh]{.hon} said,
 "There are three things for which I swear, and I narrate to you a statement, so
@@ -86,10 +78,10 @@ remember it:
 1.  The wealth of a servant of Allāh does not decrease due to charity.
 
 2.  No servant suffers injustice and remains patient except that Allāh increases
-    him in honour.
+    him in honor.
 
 3.  No servant opens the door to begging except that Allāh opens for him the
-    door of poverty -- or a statement similar to that.
+    door of poverty---or a statement similar to that.
 
 And I shall narrate to you a statement, so remember it: The world is for four
 types of people:
@@ -99,9 +91,9 @@ types of people:
     the best rank.
 
 2.  A servant whom Allāh provides with knowledge but not wealth. However, he is
-    sincere in his intention, saying: 'If I had wealth, I would act like
+    sincere in his intention, saying, 'If I had wealth, I would act like
     so-and-so.' If that is his intention, his reward is the same as that of the
-    other.
+    other (first type).
 
 3.  A servant whom Allāh provides with wealth but not knowledge, so he spends it
     recklessly without knowledge, neither fearing Allāh nor maintaining ties of
@@ -109,8 +101,7 @@ types of people:
     despicable rank.
 
 4.  A servant whom Allāh neither provides with wealth nor knowledge, yet he
-    says: 'If I had wealth, I would act like so-and-so.' If that is his
-    intention, his sin is the same as that of the other."
-
-**Source:** Jāmiʿ Al-Tirmidhī, 2325
-**Grade:** Ṣaḥiḥ
+    says, 'If I had wealth, I would act like so-and-so.' If that is his
+    intention, his sin is the same as that of the other (third
+    type)."[-@abuesa16, vol. 3, pp. 361--2, #2492]
+:::

@@ -1,5 +1,5 @@
 
-# Ḥadīth 8 \| Praying at Home** 
+# Ḥadīth 8 \| Praying at Home
 
 [قَالَ رَسُولُ اللَّهِ ﷺ: \"صَلَاةُ الرَّجُلِ التَّطَوُّعَ حَيْثُ لَا يَرَاهُ النَّاسُ تَعْدِلُ صَلَاتَهُ عَلَی
 أَعْيُنِ النَّاسِ خَمْسًا وَعِشْرِينَ.\"]{dir="rtl"}
@@ -9,20 +9,18 @@ people do not see him, is twenty-five times as equal as that which he
 performs publicly."
 
 **Source:** Musnad Abū Yaʿlā, 3821
-
 **Grade:** Ṣaḥīḥ
 
 ## Supporting Narrations {.unnumbered}
 
-[عَنْ جَابِرٍ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: \"إِذَا قَضَى أَحَدُكُمْ الصَّلَاةَ فِي مَسْجِدِهِ فَلْيَجْعَلْ
-لِبَيْتِهِ نَصِيبًا مِنْ صَلَاتِهِ، فَإِنَّ اللَّهَ جَاعِلٌ فِي بَيْتِهِ مِنْ صَلَاتِهِ خَيْرًا.\"]{dir="rtl"}
+::: hadith
+عَنْ جَابِرٍ قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: « إِذَا قَضَى أَحَدُكُمُ الصَّلَاةَ فِي مَسْجِدِهِ، فَلْيَجْعَلْ لِبَيْتِهِ نَصِيبًا مِنْ صَلَاتِهِ فَإِنَّ اللهَ جَاعِلٌ فِي بَيْتِهِ مِنْ صَلَاتِهِ خَيْرًا».
 
-Jābir [p-him]{.hon} reported that the Messenger of Allāh
-[pbuh]{.hon} said, "When one of you finishes the prayer in his masjid,
-let him perform a portion of his prayer in his house. Verily, Allāh will
-bring about good from his prayer in his house."
-
-**Source:** Ṣaḥīḥ Muslim, 778
+Jābir [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon} said,
+"When one of you finishes the prayer in his masjid, let him perform a portion of
+his prayer in his house. Verily, Allāh will bring about good from his prayer in
+his house."[-@muslim, vol. 2, p. 520, #778]
+:::
 
 
 
@@ -47,7 +45,7 @@ is like the superiority of the obligatory prayer over voluntary prayer."
 
 **Source**: al-Muʿjam al-Kabīr, 12/128
 
-**Grade:** Ḥasan by Shaykh al-Albānī
+
 
 [عَنْ صُهَيْبِ بْنِ سِنَانٍ أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: \"صَلَاةُ الْجَمَاعَةِ مِثْلُ خَمْسٍ وَعِشْرِينَ صَلَاةً
 فِي الْوَحْدَةِ، وَالصَّلَاةُ تَطَوُّعًا حَيْثُ لَا يَرَاهُ أَحَدٌ مِثْلُ خَمْسٍ وَعِشْرِينَ صَلَاةً عَلَى أَعْيُنِ
@@ -59,15 +57,14 @@ twenty-five prayers alone. A voluntary prayer where no one can see him
 is like performing twenty-five prayers under the eyes of people."
 
 **Source:** al-Muʿjam al-Kabīr, 7302
-
 **Grade:** Ṣaḥīḥ li-ghayrih by Shaykh Shuʿayb al-Arnaʾūṭ
 
-[عَنْ عَائِشَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏رَكْعَتَا الْفَجْرِ خَيْرٌ مِنَ الدُّنْيَا
-وَمَا فِيهَا\"‏.]{dir="rtl"}
 
-ʿĀ'ishah [رضي الله عنها]{dir="rtl"} reported that the Prophet
-[pbuh]{.hon} said, \"The two rakʿat of Fajr (Sunnah) are better than
-the world and all that it contains."
 
-**Source:** Ṣaḥiḥ Muslim, 725a
+::: hadith
+عَنْ عَائِشَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ: «رَكْعَتَا الْفَجْرِ خَيْرٌ مِنَ الدُّنْيَا وَمَا فِيهَا».
 
+ʿĀ'ishah [rad-f]{.hon} reported that the Prophet [pbuh]{.hon} said, "The two
+_rakʿat_ of Fajr (Sunnah) are better than the world and all that it contains."
+[-@muslim, vol. 2, pp. 462--3, #726]
+:::

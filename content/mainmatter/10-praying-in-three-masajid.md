@@ -1,5 +1,5 @@
 
-# Ḥadīth 10 \| Praying in the 3 Holiest Masajid**
+# Ḥadīth 10 \| Praying in the 3 Holiest Masajid
 
 [عَنْ جَابِرِ بْنِ عَبْدِاللَّهِ ‎رضي الله عنه‎ قَالَ: قَالَ النَّبِيُّ ‎ﷺ‎: \"صَلَاةٌ فِي مَسْجِدِي أَفْضَلُ
 مِنْ أَلْفِ صَلَاةٍ فِيمَا سِوَاهُ إِلَّا الْمَسْجِدَ الْحَرَامَ، وَالصَّلَاةُ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ
@@ -14,7 +14,6 @@ al-Ḥarām, and one prayer in al-Masjid al-Ḥarām is better than one
 hundred thousand prayers elsewhere.\"
 
 **Source:** Sunan Ibn Mājah, 1406
-
 **Grade:** Ṣaḥīḥ by Shaykh al-Albānī and Shaykh Shuʿayb al-Arnaʾūṭ
 
 ## Supporting Narrations {.unnumbered}

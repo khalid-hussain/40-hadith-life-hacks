@@ -1,5 +1,5 @@
 
-# Ḥadīth 28 \| Spread The Salam**
+# Ḥadīth 28 \| Spread The Salam
 
 [عَنْ عِمْرَانَ بْنِ حُصَيْنٍ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: جَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: السَّلَامُ
 عَلَيْكُمْ، فَرَدَّ عَلَيْهِ، ثُمَّ جَلَسَ، فَقَالَ النَّبِيُّ ﷺ: \"عَشْرٌ\". ثُمَّ جَاءَ آخَرُ فَقَالَ: السَّلَامُ
@@ -7,7 +7,7 @@
 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، فَرَدَّ عَلَيْهِ فَجَلَسَ، فَقَالَ:
 \"ثَلَاثُونَ\".]{dir="rtl"}
 
-ʿImrān Ibn Ḥuṣayn ([p-him]{.hon}) reported that a man came
+ʿImrān Ibn Ḥuṣayn [p-him]{.hon} reported that a man came
 to the Prophet [pbuh]{.hon} and said, "Al-Salāmu ʿalaykum" (May peace
 be upon you). The Messenger of Allāh [pbuh]{.hon} replied to his
 greeting, and the man sat down. The Prophet [pbuh]{.hon} said, "Ten"

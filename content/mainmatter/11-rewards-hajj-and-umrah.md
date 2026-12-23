@@ -1,12 +1,12 @@
 
-# Ḥadīth 11 \| Get the Rewards of Hajj and ʿUmrah**
+# Ḥadīth 11 \| Get the Rewards of Hajj and ʿUmrah
 
 [عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ مَنْ صَلَّى الْغَدَاةَ
 فِي جَمَاعَةٍ ثُمَّ قَعَدَ يَذْكُرُ اللَّهَ حَتَّى تَطْلُعَ الشَّمْسُ ثُمَّ صَلَّى رَكْعَتَيْنِ كَانَتْ لَهُ كَأَجْرِ حَجَّةٍ
 وَعُمْرَةٍ ‏\"‏ ‏.‏ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ تَامَّةٍ تَامَّةٍ
 تَامَّة]{dir="rtl"}ٍ
 
-Anas Ibn Mālik ([p-him]{.hon}) narrated that the Messenger
+Anas Ibn Mālik [p-him]{.hon} narrated that the Messenger
 of Allāh [pbuh]{.hon} said, "Whoever prays Fajr in congregation,
 then sits remembering Allāh until the sun has risen, then he prays two
 rak\'ahs, then for him is the reward like that of a Ḥajj and ʿUmrah."
@@ -40,7 +40,7 @@ Ibn ʿAbbās [p-two]{.hon} reported that the Messenger of Allāh [pbuh]{.hon} sa
 [عَنْ سَهْلِ بْنِ حُنَيْفٍ رضي الله عنه، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: «مَنْ تَطَهَّرَ فِي بَيْتِهِ، ثُمَّ
 أَتَى مَسْجِدَ قُبَاءَ فَصَلَّى فِيهِ صَلَاةً، كَانَ لَهُ كَأَجْرِ عُمْرَةٍ»]{dir="rtl"}
 
-Sahl ibn Hunayf ([p-him]{.hon}) reported that the Messenger
+Sahl ibn Hunayf [p-him]{.hon} reported that the Messenger
 of Allāh [pbuh]{.hon} said, "Whoever purifies himself at home, then
 goes to Masjid Quba and prays in it, he will have the reward of 'Umrah."
 

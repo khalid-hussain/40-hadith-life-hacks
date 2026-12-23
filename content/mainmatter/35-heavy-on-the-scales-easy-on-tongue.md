@@ -1,46 +1,50 @@
 
-# Ḥadīth 35 \| Heavy on the Scales - Easy on the Tongues**
+<!-- TODO This is actually two hadiths -->
+<!-- TODO Fix the arrangement of this hadith -->
 
-[عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: \"مَنْ قَالَ: لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا
-شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، فِي يَوْمٍ مِائَةَ مَرَّةٍ، كَانَتْ
-لَهُ عَدْلَ عَشْرِ رِقَابٍ، وَكُتِبَتْ لَهُ مِائَةُ حَسَنَةٍ، وَمُحِيَتْ عَنْهُ مِائَةُ سَيِّئَةٍ، وَكَانَتْ لَهُ حِرْزًا
-مِنَ الشَّيْطَانِ يَوْمَهُ ذَلِكَ حَتَّى يُمْسِيَ، وَلَمْ يَأْتِ أَحَدٌ بِأَفْضَلَ مِمَّا جَاءَ بِهِ إِلَّا رَجُلٌ عَمِلَ
-أَكْثَرَ مِنْهُ.\"]{dir="rtl"}
+# Ḥadīth 35 \| Heavy on the Scales - Easy on the Tongues
+
+<!-- TODO ChatGPT translation -->
+
+::: hadith
+عَنْ أَبِي هُرَيْرَةَ رضي الله عنه: أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ: «مَنْ قَالَ: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، فِي يَوْمٍ مِائَةَ مَرَّةٍ كَانَتْ لَهُ عَدْلَ عَشْرِ رِقَابٍ وَكُتِبَتْ لَهُ مِائَةُ حَسَنَةٍ وَمُحِيَتْ عَنْهُ مِائَةُ سَيِّئَةٍ وَكَانَتْ لَهُ حِرْزًا مِنَ الشَّيْطَانِ يَوْمَهُ ذَلِكَ حَتَّى يُمْسِيَ وَلَمْ يَأْتِ أَحَدٌ بِأَفْضَلَ مِمَّا جَاءَ بِهِ إِلَّا أَحَدٌ عَمِلَ أَكْثَرَ مِنْ ذَلِكَ».
+
+Abū Hurayrah [p-him]{.hon} narrated that the Messenger of Allāh [pbuh]{.hon}
+said, "Whoever says,
+
+لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+
+_Lā ilāha illa Allāh waḥdahu lā sharīka lah, lahu al-mulku wa lahu al-ḥamdu
+wa-huwa ʿalá kulli shayʾin qadīr._
+
+'There is no deity worthy of worship except Allāh, alone, without any partner.
+To Him belongs the dominion, and to Him belongs all praise, and He is over all
+things All-Powerful,' [one hundred]{.smallcaps} times in a day, it will be
+equivalent to freeing ten slaves, a hundred good deeds will be written for him,
+a hundred sins will be erased from him, and it will be a protection for him from
+Shayṭān that day until evening. No one will come with something better than what
+he has done, except a person who does more than this."[-@bukhari, vol. 3, p.
+214, #3293]
+:::
+<!-- Version that mentions 10 times only: [-@muslim, vol. 7, p. 60, #2791] -->
+
 
 [وَقَالَ: \"مَنْ قَالَ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، فِي يَوْمٍ مِائَةَ مَرَّةٍ، حُطَّتْ عَنْهُ خَطَايَاهُ وَإِنْ
 كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ.\"]{dir="rtl"}
 
-Abū Hurayrah ([p-him]{.hon}) narrated that the Messenger of
-Allāh [pbuh]{.hon} said, "Whoever says:
 
-[لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ
-قَدِيرٌ]{dir="rtl"}
+He [pbuh]{.hon} also said, "Whoever says,
 
-*'Lā ilāha illa Allāh waḥdahu lā sharīka lah, lahu al-mulku wa lahu
-al-ḥamdu wa-huwa ʿalā kulli shayʾin qadīr'*
+سُبْحَانَ اللَّهِ وَبِحَمْدِهِ
 
-'There is no deity worthy of worship except Allāh, alone, without any
-partner. To Him belongs the dominion, and to Him belongs all praise, and
-He is over all things All-Powerful.' - a hundred times in a day, it will
-be equivalent to freeing ten slaves, a hundred good deeds will be
-written for him, a hundred sins will be erased from him, and it will be
-a protection for him from Shayṭān that day until evening. No one will
-come with something better than what he has done, except a person who
-does more than this."
+_Subḥānallāhi wa biḥamdih_
 
-He [pbuh]{.hon} also said, "Whoever says:
+'Glory is to Allāh, and all praise is due to Him,' [one hundred]{.smallcaps}
+times in a day, his sins will be erased even if they are like the foam of the
+sea."[-@bukhari, vol. 3, p. 214, #6405]
 
-[سُبْحَانَ اللَّهِ وَبِحَمْدِهِ]{dir="rtl"}
+<!-- Both Zikrs in one hadith: [-@muslim, vol. 7, p. 59, #2789] -->
 
-*'Subḥānallāhi wa biḥamdih'*
-
-'Glory is to Allāh, and all praise is due to Him' - one hundred times in
-a day, his sins will be erased even if they are like the foam of the
-sea.\"
-
-**Source:** Ṣaḥīḥ al-Bukhārī, 6403 and Ṣaḥīḥ Muslim, 2691
-
-**\**
 
 ## Supporting Narrations {.unnumbered}
 
@@ -62,25 +66,24 @@ belongs the sovereignty and to Him belongs all praise, and He has power
 over all things.' - ten times, it will be as if he freed four slaves
 from the progeny of Ismāʿīl."
 
-**\
-Source:** Ṣaḥīḥ Muslim, 2693
+**Source:** Ṣaḥīḥ Muslim, 2693
 
-[عَنْ مُصْعَبِ بْنِ سَعْدٍ، حَدَّثَنِي أَبِي قَالَ، كُنَّا عِنْدَ رَسُولِ اللَّهِ صلى الله عليه وسلم
-فَقَالَ ‏\"‏ أَيَعْجِزُ أَحَدُكُمْ أَنْ يَكْسِبَ كُلَّ يَوْمٍ أَلْفَ حَسَنَةٍ ‏\"‏ ‏.‏ فَسَأَلَهُ سَائِلٌ مِنْ جُلَسَائِهِ
-كَيْفَ يَكْسِبُ أَحَدُنَا أَلْفَ حَسَنَةٍ قَالَ ‏\"‏ يُسَبِّحُ مِائَةَ تَسْبِيحَةٍ فَيُكْتَبُ لَهُ أَلْفُ حَسَنَةٍ أَوْ يُحَطُّ
-عَنْهُ أَلْفُ خَطِيئَةٍ ‏\"‏.]{dir="rtl"}
 
-Mus\'ab ibn Sa\'d reported that his father (Sa'd bin Abi Waqqas [رضي
-الله عنه]{dir="rtl"}) told him that he had been in the company of
-Allāh\'s Messenger [pbuh]{.hon} that he narrated, "We were with the
-Messenger of Allāh [pbuh]{.hon} when he asked, 'Is anyone of you
-unable to earn a thousand good deeds?' One of those present asked, 'How
-can one earn a thousand good deeds in a day?' He [pbuh]{.hon}
-replied, 'By saying: Subḥān-Allāh a hundred times, then one thousand
-good deeds will be recorded for him or one thousand sins will be erased
-from his record."
 
-**Source:** Ṣaḥīḥ Muslim, 2698
+
+::: hadith
+عَنْ مُصْعَبِ بْنِ سَعْدٍ، حَدَّثَنِي أَبِي قَالَ: كُنَّا عِنْدَ رَسُولِ اللهِ صلى الله عليه وسلم فَقَالَ: «أَيَعْجِزُ أَحَدُكُمْ أَنْ يَكْسِبَ كُلَّ يَوْمٍ أَلْفَ حَسَنَةٍ؟» فَسَأَلَهُ سَائِلٌ مِنْ جُلَسَائِهِ كَيْفَ يَكْسِبُ أَحَدُنَا أَلْفَ حَسَنَةٍ؟ قَالَ: «يُسَبِّحُ مِائَةَ تَسْبِيحَةٍ، فَيُكْتَبُ لَهُ أَلْفُ حَسَنَةٍ، أَوْ يُحَطُّ عَنْهُ أَلْفُ خَطِيئَةٍ».
+
+Muṣʿab ibn Saʿd reported that his father (Saʿd ibn Abī Waqqāṣ) [p-two]{.hon}
+told him, "We were with the Messenger of Allāh [pbuh]{.hon} when he asked, 'Is
+anyone of you unable to earn a thousand good deeds?' One of those present asked,
+'How can one earn a thousand good deeds in a day?' He [pbuh]{.hon} replied, 'By
+saying, "Subḥān-Allāh," a hundred times, then one thousand good deeds will be
+recorded for him or one thousand sins will be erased from his
+record.'"[-@muslim, vol. 7, p. 63, #2796]
+:::
+
+
 
 [عَنْ جُوَيْرِيَةَ بِنْتِ الْحَارِثِ، أَنَّ النَّبِيَّ ﷺ قَالَ لَهَا: \"لَقَدْ قُلْتُ بَعْدَكِ أَرْبَعَ كَلِمَاتٍ
 ثَلَاثَ مَرَّاتٍ، لَوْ وُزِنَتْ بِمَا قُلْتِ مُنْذُ الْيَوْمِ لَوَزَنَتْهُنَّ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ
@@ -106,11 +109,15 @@ may be used in recording His words."
 
 **Source:** Ṣaḥīḥ Muslim, 2726
 
+
+
+
+
 [عَنْ ابْنِ مَسْعُودٍ رضي الله عنه قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: \"مَنْ قَالَ: أَسْتَغْفِرُ اللَّهَ
 الَّذِي لَا إِلٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ، غُفِرَتْ ذُنُوبُهُ، وَإِنْ كَانَ قَدْ فَرَّ مِنَ
 الزَّحْفِ\".]{dir="rtl"}
 
-Ibn Masʿūd ([p-him]{.hon}) narrated that the Messenger of
+Ibn Masʿūd [p-him]{.hon} narrated that the Messenger of
 Allāh [pbuh]{.hon} said, "Whoever says:
 
 [أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ]{dir="rtl"}
@@ -126,6 +133,10 @@ forgiven, even if he had fled from the battlefield."
 
 **Grade:** Ṣaḥīḥ by Shaykh al-Albānī
 
+
+
+<!-- TODO Come back to this: Fatimah Grind hadith -->
+
 [عَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، قَالَتْ فَاطِمَةُ عَلَيْهَا السَّلَامُ لِلنَّبِيِّ ﷺ: «يَا رَسُولَ اللَّهِ، مَا
 تَرَى أَنَّى قَدْ طَحَنْتُ، وَنَثَرَ فِي يَدَيَّ، وَأَثَّرَ فِي صَدْرِي، وَقَدْ جَاءَكَ سَبْيٌ فَأَعْطِنِي
 خَادِمًا؟»]{dir="rtl"}
@@ -134,30 +145,37 @@ forgiven, even if he had fled from the battlefield."
 فِرَاشِكُمَا فَسَبِّحَا اللَّهَ ثَلَاثًا وَثَلَاثِينَ، وَاحْمَدَا اللَّهَ ثَلَاثًا وَثَلَاثِينَ، وَكَبِّرَا اللَّهَ
 أَرْبَعًا وَثَلَاثِينَ، فَهُوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ».]{dir="rtl"}
 
-ʿAlī [p-him]{.hon} narrated that Fāṭimah [عليها
-السلام]{dir="rtl"} said to the Prophet [pbuh]{.hon}, "O Messenger of
-Allāh, look at how much I have to grind! My hands have become rough, and
-my chest has been affected. A group of captives has arrived, so give me
-a servant."
+ʿAlī [p-him]{.hon} narrated that Fāṭimah [s-two]{.hon} said to the Prophet
+[pbuh]{.hon}, "O Messenger of Allāh, look at how much I have to grind! My hands
+have become rough, and my chest has been affected. A group of captives has
+arrived, so give me a servant."
 
-The Prophet [pbuh]{.hon} replied, "Shall I not inform you both of
-something better than what you asked for? When you go to bed, say
-SubḥānAllāh (Glory be to Allāh) thirty-three times, Alḥamdulillāh (All
-praise is due to Allāh) thirty-three times, and Allāhu Akbar (Allāh is
-the Greatest) thirty-four times. That is better for you than a servant."
+The Prophet [pbuh]{.hon} replied, "Shall I not inform you both of something
+better than what you asked for? When you go to bed, say 'SubḥānAllāh (Glory be
+to Allāh),' thirty-three times, 'Alḥamdulillāh (All praise is due to Allāh),'
+thirty-three times, and 'Allāhu Akbar (Allāh is the Greatest),' thirty-three
+times (thirty-four times in ). That is better for you than a servant."
 
 **Source:** Ṣaḥīḥ al-Bukhārī, 6318 and Ṣaḥīḥ Muslim, 2727
+[-@bukhari, vol. 5, pp. 376--7, #6318]
+
 
 Shaykh al-Islām Ibn Taymīyah said, "Remembrance of Allāh (_dhikr_) is to the
 heart what water is to fish. What happens to a fish when it is taken out of
-water?" \[Majmu' al-Fatawa\] The Shaykh emphasizes that _dhikr_ is one of the
+water?"[@wabilsayyib, p. 96] The Shaykh emphasizes that _dhikr_ is one of the
 easiest yet most effective acts of worship. Unlike physical acts that require
 effort, _dhikr_ can be done anywhere, at any time, and yet, its rewards surpass
 even great physical struggles.
 
-Imam Ibn al-Qayyim [m-him]{.hon} said, "When the veil has been
-lifted on the day of judgement revealing the value of good deeds for the
-people they\'ll not see any action better in reward than the remembrance
-of Allāh (Dhikr). At that time a group of people who\'ll sigh because
-they missed out and say, 'There was nothing easier for us than dhikr and
-yet we did not do it.'" \[al-Waabil al-Sayyib\]
+Imam Ibn al-Qayyim [m-him]{.hon} relates from ʿUmar, the freedman of Ghufrah,
+“When the veil is lifted from people's eyes on the Day of Resurrection,
+revealing the rewards of their deeds, they will find no deed more excellent in
+reward than the remembrance of Allah (_dhikr_). At that, some people will deeply
+regret their missed opportunities and say, ‘There was nothing easier for us than
+the remembrance of Allah (_dhikr_).’”[@wabilsayyib, p. 188]
+
+<!-- Imam Ibn al-Qayyim [m-him]{.hon} said, "When the veil has been lifted on the day
+of judgment revealing the value of good deeds for the people they'll not see
+any action better in reward than the remembrance of Allāh (_dhikr_). At that time
+a group of people who'll sigh because they missed out and say, 'There was
+nothing easier for us than _dhikr_ and yet we did not do it.'" -->

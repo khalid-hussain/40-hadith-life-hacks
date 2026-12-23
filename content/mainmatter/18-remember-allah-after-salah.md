@@ -22,7 +22,7 @@ have mercy on him.'"[-@bukhari, vol. 1, pp. 259--60, #445; -@muslim, vol. 2, p.
 الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، غُفِرَتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ
 الْبَحْرِ.\"]{dir="rtl"}
 
-Abū Hurayrah ([p-him]{.hon}) reported that the Messenger of
+Abū Hurayrah [p-him]{.hon} reported that the Messenger of
 Allāh [pbuh]{.hon} said, "Whoever glorifies Allāh (saying Subḥān
 Allāh) thirty-three times after every ṣalāh, praises Him (saying
 Alḥamdulillāh) thirty-three times, and magnifies Him (saying Allāhu
@@ -42,10 +42,13 @@ are as abundant as the foam of the sea."
 
 **Source:** Ṣaḥīḥ Muslim, 597a
 
+
+
+
 [عَنْ أَبِي أُمَامَةَ رَضِيَ اللَّهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: \"مَنْ قَرَأَ آيَةَ الْكُرْسِيِّ دُبُرَ
 كُلِّ صَلاَةٍ مَكْتُوبَةٍ لَمْ يَمْنَعْهُ مِنْ دُخُولِ الْجَنَّةِ إِلَّا أَنْ يَمُوتَ\".]{dir="rtl"}
 
-Abū Umāmah ([p-him]{.hon}) reported that the Messenger of
+Abū Umāmah [p-him]{.hon} reported that the Messenger of
 Allāh [pbuh]{.hon} said, "Whoever recites Āyat al-Kursī after every
 obligatory ṣalāh, nothing will prevent him from entering Jannah except
 death."

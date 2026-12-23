@@ -1,19 +1,15 @@
 
-# Ḥadīth 19 \| Build Your Jannah** 
+# Ḥadīth 19 \| Build Your Jannah
 
-[عَنْ أُمِّ حَبِيبَةَ رضي الله عنها، قَالَتْ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ: \"مَنْ صَلَّى اثْنَتَيْ
-عَشْرَةَ رَكْعَةً فِي يَوْمٍ وَلَيْلَةٍ، بُنِيَ لَهُ بِهِنَّ بَيْتٌ فِي الْجَنَّةِ\". قَالَتْ أُمُّ حَبِيبَةَ: فَمَا
-تَرَكْتُهُنَّ مُنْذُ سَمِعْتُهُنَّ مِنْ رَسُولِ اللَّهِ ﷺ. وَقَالَ عَنْبَسَةُ: فَمَا تَرَكْتُهُنَّ مُنْذُ سَمِعْتُهُنَّ مِنْ
-أُمِّ حَبِيبَةَ. وَقَالَ عَمْرُو بْنُ أَوْسٍ: مَا تَرَكْتُهُنَّ مُنْذُ سَمِعْتُهُنَّ مِنْ عَنْبَسَةَ. وَقَالَ النُّعْمَانُ
-بْنُ سَالِمٍ: مَا تَرَكْتُهُنَّ مُنْذُ سَمِعْتُهُنَّ مِنْ عَمْرِو بْنِ أَوْسٍ\".]{dir="rtl"}
+::: hadith
+عَنْ أُمِّ حَبِيبَةَ تَقُولُ: سَمِعْتُ رَسُولَ اللهِ صلى الله عليه وسلم يَقُولُ: «مَنْ صَلَّى اثْنَتَيْ عَشْرَةَ رَكْعَةً فِي يَوْمٍ وَلَيْلَةٍ بُنِيَ لَهُ بِهِنَّ بَيْتٌ فِي الْجَنَّةِ». قَالَتْ أُمُّ حَبِيبَةَ: فَمَا تَرَكْتُهُنَّ مُنْذُ سَمِعْتُهُنَّ مِنْ رَسُولِ اللهِ صلى الله عليه وسلم. وَقَالَ عَنْبَسَةُ: فَمَا تَرَكْتُهُنَّ مُنْذُ سَمِعْتُهُنَّ مِنْ أُمِّ حَبِيبَةَ. وَقَالَ عَمْرُو بْنُ أَوْسٍ: مَا تَرَكْتُهُنَّ مُنْذُ سَمِعْتُهُنَّ مِنْ عَنْبَسَةَ. وَقَالَ النُّعْمَانُ بْنُ سَالِمٍ: مَا تَرَكْتُهُنَّ مُنْذُ سَمِعْتُهُنَّ مِنْ عَمْرِو بْنِ أَوْسٍ.
 
-Narrated Umm Ḥabībah [رضي الله عنها]{dir="rtl"} (the wife of the Prophet
-[pbuh]{.hon}): I heard the Messenger of Allāh [pbuh]{.hon} say,
-"Whoever prays twelve rakʿāt during the day and night, a house will be
-built for him in Jannah."
+Narrated Umm Ḥabībah [p-her]{.hon} (the wife of the Prophet): I heard the
+Messenger of Allāh [pbuh]{.hon} say, "Whoever prays twelve _rakʿāt_ during the
+day and night, a house will be built for him in Jannah."
 
-Umm Ḥabībah [رضي الله عنها]{dir="rtl"} said, "I have never abandoned
-them since I heard it from the Messenger of Allāh [pbuh]{.hon}."
+Umm Ḥabībah [p-her]{.hon} said, "I have never abandoned them since I heard it
+from the Messenger of Allāh [pbuh]{.hon}."
 
 ʿAnbasah said, "I have never abandoned them since I heard them from Umm
 Ḥabībah."
@@ -21,10 +17,11 @@ them since I heard it from the Messenger of Allāh [pbuh]{.hon}."
 ʿAmr ibn Aws said, "I have never abandoned them since I heard them from
 ʿAnbasah."
 
-Al-Nuʿmān ibn Sālim said, "I have never abandoned them since I heard
-them from ʿAmr ibn Aws."
+Al-Nuʿmān ibn Sālim said, "I have never abandoned them since I heard them from
+ʿAmr ibn Aws."[-@muslim, vol. 2, pp. 464--5, #729]
+:::
 
-**Source**: Ṣaḥīḥ Muslim, 728a
+
 
 ## Supporting Narrations {.unnumbered}
 
@@ -32,8 +29,6 @@ them from ʿAmr ibn Aws."
 رَكْعَةً مِنَ السُّنَّةِ، بَنَى اللَّهُ لَهُ بَيْتًا فِي الْجَنَّةِ، أَرْبَعِ رَكَعَاتٍ قَبْلَ الظُّهْرِ، وَرَكْعَتَيْنِ
 بَعْدَهَا، وَرَكْعَتَيْنِ بَعْدَ الْمَغْرِبِ، وَرَكْعَتَيْنِ بَعْدَ الْعِشَاءِ، وَرَكْعَتَيْنِ قَبْلَ
 الْفَجْرِ\".]{dir="rtl"}
-
-[]{dir="ltr"}
 
 ʿĀʾishah [رضي الله عنها]{dir="rtl"} narrated that Allāh\'s Messenger
 [pbuh]{.hon} said, "Whoever is consistent in praying twelve rakʿāt
@@ -51,13 +46,11 @@ of Sunnah, Allāh will build a house for him in Jannah:
 
 **Source:** Jāmiʿ Al-Tirmidhī, 414
 
-Grade: Ḥasan Ṣaḥīḥ by Imam al-Tirmidhī
 
-[عَنْ عُثْمَانَ بْنِ عَفَّانَ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"مَنْ بَنَى
-مَسْجِدًا لِلَّهِ بَنَى اللَّهُ لَهُ فِي الْجَنَّةِ مِثْلَهُ ‏\"‏ ‏.‏]{dir="rtl"}
+::: hadith
+عَنْ عُثْمَانَ بْنِ عَفَّانَ، قَالَ: سَمِعْتُ رَسُولَ اللهِ صلى الله عليه وسلم يَقُولُ: «مَنْ بَنَى مَسْجِدًا لِلهِ بَنَى اللهُ لَهُ فِي الْجَنَّةِ مِثْلَهُ».
 
-ʿUthmān ibn ʿAffān ([p-him]{.hon}) narrated that he heard
-the Messenger of Allāh [pbuh]{.hon} say, "Whoever builds a masjid
-for Allāh, Allāh will build for him a house like it in Jannah."
-
-**Source:** Ṣaḥīḥ Muslim, 533d
+ʿUthmān ibn ʿAffān [p-him]{.hon} narrated that he heard the Messenger of Allāh
+[pbuh]{.hon} say, "Whoever builds a _masjid_ for Allāh, Allāh will build for him a
+house like it in Jannah."[-@muslim, vol. 2, p. 265, #523/1]
+:::

@@ -1,6 +1,6 @@
 
 
-# Ḥadīth 27 \| The Golden Hours for Duʿā**
+# Ḥadīth 27 \| The Golden Hours for Duʿā
 
 [عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، عَنْ رَسُولِ اللَّهِ ﷺ أَنَّهُ قَالَ: \"يَوْمُ الْجُمُعَةِ ثِنْتَا عَشْرَةَ -
 يُرِيدُ سَاعَةً - لَا يُوجَدُ مُسْلِمٌ يَسْأَلُ اللَّهَ عَزَّ وَجَلَّ شَيْئًا إِلَّا آتَاهُ اللَّهُ عَزَّ وَجَلَّ،
@@ -33,7 +33,7 @@ Decree in Ramaḍān.\" ‎\[Zād al-Maʿād, 1398\]
 قَدْ قَالَ رَسُولُ اللَّهِ ﷺ: \"مَنْ جَلَسَ مَجْلِسًا يَنْتَظِرُ الصَّلَاةَ فَهُوَ فِي صَلَاةٍ\"؟ قُلْتُ: بَلَى.
 قَالَ: فَهُوَ ذَاكَ.]{dir="rtl"}
 
-Abū Hurayrah ([p-him]{.hon}) narrated that the Messenger of
+Abū Hurayrah [p-him]{.hon} narrated that the Messenger of
 Allāh [pbuh]{.hon} said, "The best day that the sun has risen upon is
 Friday. On it Ādam was created, on it he entered Jannah, and on it, he
 was sent down from it. And in it there is an hour in which the Muslim

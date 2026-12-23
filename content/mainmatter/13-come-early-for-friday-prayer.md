@@ -1,22 +1,18 @@
 
-# Ḥadīth 13 \| Come Early for Friday Ṣalāh** 
+# Ḥadīth 13 \| Come Early for Friday Ṣalāh
 
-[عَنْ أَبِي هُرَيْرَةَ رضي الله عنه، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: \"إِذَا كَانَ يَوْمُ الْجُمُعَةِ،
-كَانَ عَلَى كُلِّ بَابٍ مِنْ أَبْوَابِ الْمَسْجِدِ مَلَائِكَةٌ يَكْتُبُونَ الْأَوَّلَ فَالْأَوَّلَ، فَإِذَا جَلَسَ
-الْإِمَامُ طَوَوُا الصُّحُفَ وَجَاءُوا يَسْتَمِعُونَ الذِّكْرَ، وَمَثَلُ الْمُهَجِّرِ كَمَثَلِ الَّذِي يُهْدِي بَدَنَةً،
-ثُمَّ كَالَّذِي يُهْدِي بَقَرَةً، ثُمَّ كَالَّذِي يُهْدِي كَبْشًا، ثُمَّ كَالَّذِي يُهْدِي دَجَاجَةً، ثُمَّ كَالَّذِي
-يُهْدِي بَيْضَةً\".]{dir="rtl"}
+::: hadith
+عَنْ أَبِي هُرَيْرَةَ يَقُولُ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «إِذَا كَانَ يَوْمُ الْجُمُعَةِ كَانَ عَلَى كُلِّ بَابٍ مِنْ أَبْوَابِ الْمَسْجِدِ مَلَائِكَةٌ يَكْتُبُونَ الْأَوَّلَ فَالْأَوَّلَ. فَإِذَا جَلَسَ الْإِمَامُ طَوَوُا الصُّحُفَ وَجَاءُوا يَسْتَمِعُونَ الذِّكْرَ. وَمَثَلُ الْمُهَجِّرِ كَمَثَلِ الَّذِي يُهْدِي الْبَدَنَةَ. ثُمَّ كَالَّذِي يُهْدِي بَقَرَةً. ثُمَّ كَالَّذِي يُهْدِي الْكَبْشَ. ثُمَّ كَالَّذِي يُهْدِي الدَّجَاجَةَ. ثُمَّ كَالَّذِي يُهْدِي الْبَيْضَةَ».
 
-Abū Hurayrah ([p-him]{.hon}) narrated that the Messenger of
-Allāh [pbuh]{.hon} said, "When it is Friday, the angels stand at every
-door of the masjid and record the people in the order of their arrival.
-When the Imām sits (on the pulpit for delivering the sermon), they fold
-up their scrolls and listen to the reminder. The one who comes early is
-like the one who offers a she-camel in sacrifice, the next like one who
-offers a cow, the next like one who offers a ram, the next like one who
-offers a hen, and the next like one who offers an egg."
-
-**Source:** Ṣaḥīḥ Muslim, 850b
+Abū Hurayrah [p-him]{.hon} narrated that the Messenger of Allāh [pbuh]{.hon}
+said, "When it is Friday, the angels stand at every door of the masjid and
+record the people in the order of their arrival. When the Imām sits (on the
+pulpit for delivering the sermon), they fold up their scrolls and listen to the
+reminder. The one who comes early is like the one who offers a she-camel in
+sacrifice, the next like one who offers a cow, the next like one who offers a
+ram, the next like one who offers a hen, and the next like one who offers an
+egg."[-@muslim, vol. 3, pp. 17---, #859]
+:::
 
 ## Supporting Narrations {.unnumbered}
 
@@ -45,10 +41,9 @@ towards the khutbah, he receives the reward of fasting and praying for a whole
 year."
 
 **Source:** Musnad Aḥmad, 16340
-
 **Grade:** Ṣaḥīḥ by Shuʿayb al-Arnaʾūṭ
 
-al-Mullā ʿAlī al-Qārī ([m-him]{.hon}) said, "The people of
+Al-Mullā ʿAlī al-Qārī ([m-him]{.hon}) said, "The people of
 knowledge say, 'We do not know of a hadith of the Prophet
 [pbuh]{.hon} which has more reward than this hadith.'" \[Mirqāt
 al-Mafātīḥ\]

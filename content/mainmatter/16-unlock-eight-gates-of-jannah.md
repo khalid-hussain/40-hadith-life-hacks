@@ -1,5 +1,5 @@
 
-# Ḥadīth 16 \| Unlock The 8 Gates of Jannah**
+# Ḥadīth 16 \| Unlock The 8 Gates of Jannah
 
 [عَنْ عُقْبَةَ بْنِ عَامِرٍ رضي الله عنه قَالَ: كُنَّا نَرْعَى عَلَى عَهْدِ رَسُولِ اللَّهِ ﷺ، فَلَمَّا
 كَانَتْ نَوْبَتِي، رَجَعْتُ بِعَشِيٍّ، فَوَجَدْتُ رَسُولَ اللَّهِ ﷺ قَائِمًا يُحَدِّثُ النَّاسَ، فَأَدْرَكْتُ مِنْ
@@ -18,7 +18,7 @@
 وَرَسُولُهُ، إِلَّا فُتِحَتْ لَهُ أَبْوَابُ الْجَنَّةِ الثَّمَانِيَةُ، يَدْخُلُ مِنْ أَيِّهَا
 شَاءَ.\"]{dir="rtl"}
 
-ʿUqbah Ibn ʿĀmir ([p-him]{.hon}) reported, "We were assigned
+ʿUqbah Ibn ʿĀmir [p-him]{.hon} reported, "We were assigned
 the task of tending the camels. When my turn came, I returned in the
 evening after grazing them and found the Messenger of Allāh
 [pbuh]{.hon} standing and addressing the people. I heard him say,
@@ -66,7 +66,7 @@ Allāh [pbuh]{.hon}, Allāh benefited me with it as much as He willed.
 And when someone among his companions narrated to me, I would ask him to
 swear an oath; if he swore, I would believe him.
 
-Abū Bakr ([p-him]{.hon}) narrated to me---and Abū Bakr spoke
+Abū Bakr [p-him]{.hon} narrated to me---and Abū Bakr spoke
 the truth---saying: I heard the Messenger of Allāh [pbuh]{.hon} say,
 "No servant commits a sin, then performs ablution (wuḍūʾ) excellently,
 then stands and prays two rakʿahs, then seeks forgiveness from Allāh,
@@ -84,7 +84,7 @@ Grade: Ṣaḥīḥ by Shaykh al-Albānī
 [عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ قَالَ رَضِيتُ
 بِاللَّهِ رَبًّا وَبِالإِسْلاَمِ دِينًا وَبِمُحَمَّدٍ رَسُولاً وَجَبَتْ لَهُ الْجَنَّةُ ‏\"‏ ‏.‏]{dir="rtl"}
 
-Abū Saʿīd al-Khudrī ([p-him]{.hon}) reported that the
+Abū Saʿīd al-Khudrī [p-him]{.hon} reported that the
 Messenger of Allāh [pbuh]{.hon} said, "Whoever says:
 
 [رَضِيتُ بِاللَّهِ رَبًّا وَبِالإِسْلاَمِ دِينًا وَبِمُحَمَّدٍ رَسُولاً]{dir="rtl"}

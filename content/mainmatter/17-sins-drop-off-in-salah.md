@@ -1,11 +1,11 @@
 
-# Ḥadīth 17 \| Sins Drop Off in Ṣalāh**
+# Ḥadīth 17 \| Sins Drop Off in Ṣalāh
 
 [عَنْ سَلْمَانَ الْفَارِسِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ الْمُسْلِمَ يُصَلِّي
 وَخَطَايَاهُ مَرْفُوعَةٌ عَلَى رَأْسِهِ، كُلَّمَا سَجَدَ تَحَاطَّتْ، فَيَفْرُغُ حِينَ يَفْرُغُ مِنْ صَلَاتِهِ وَقَدْ
 تَحَاتَّتْ خَطَايَاهُ.]{dir="rtl"}
 
-Salmān al-Fārisī ([p-him]{.hon}) reported that the Messenger
+Salmān al-Fārisī [p-him]{.hon} reported that the Messenger
 of Allāh [pbuh]{.hon} said, "Indeed, when a Muslim prays, his sins
 are placed above his head. Each time he prostrates, they fall off. Thus,
 when he finishes his prayer, he has been cleansed of his sins."
