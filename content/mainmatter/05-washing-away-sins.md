@@ -50,24 +50,36 @@ is mindfulness." -->
 
 
 
-
-[عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ (رضي الله عنه) قَالَ: قَالَ رَسُولُ اللَّهِ (ﷺ): \"أَتَانِي رَبِّي
-عَزَّ وَجَلَّ اللَّيْلَةَ فِي أَحْسَنِ صُورَةٍ فَقَالَ: يَا مُحَمَّدُ، هَلْ تَدْرِي فِيمَ يَخْتَصِمُ الْمَلَأُ
-الْأَعْلَى؟ قَالَ: نَعَمْ، فِي الْكَفَّارَاتِ وَالدَّرَجَاتِ؛ وَالْمَشْيِ عَلَى الْأَقْدَامِ إِلَى الْجَمَاعَاتِ،
-وَإِسْبَاغِ الْوُضُوءِ فِي السَّبَرَاتِ، وَانْتِظَارِ الصَّلَاةِ بَعْدَ الصَّلَاةِ، فَمَنْ حَافَظَ عَلَيْهِنَّ عَاشَ
-بِخَيْرٍ وَمَاتَ بِخَيْرٍ، وَكَانَ مِنْ خَطِيئَتِهِ كَيَوْمِ وَلَدَتْهُ أُمُّهُ.\"]{dir="rtl"}
+::: hadith
+عَنِ ابْنِ عَبَّاسٍ رضي الله عنهما، أَنَّ النَّبِيَّ صلى الله عليه وسلم قال: «أَتَانِي رَبِّي فِي أَحْسَنِ صُورَةٍ، فَقَالَ: يَا مُحَمَّدُ، فَقُلْتُ: لَبَّيْكَ رَبِّي وسَعْدَيْكَ! قَالَ: فِيمَ يَختَصِمُ المَلَأُ الأَعْلَى؟ قُلْتُ: رَبِّ لَا أَدْرِي، فَوَضَعَ يَدَهُ بَيْنَ كَتِفَيَّ، حَتَّى وَجَدْتُ بَرْدَهَا بَيْنَ ثَدْيَيَّ فَعَلِمْتُ مَا بَيْنَ المَشْرِقِ وَالمَغْرِبِ، فَقَالَ: يَا مُحَمَّدُ، فَقُلْتُ: لَبَّيْكَ وَسَعْدَيْكَ! قَالَ: فِيمَ يَخْتَصِمُ المَلَأُ الأَعْلَى؟ قُلْتُ: فِي الدَّرَجَاتِ وَالكَفَّارَاتِ، وَفِي نَقْلِ الأَقْدَامِ إِلَى الجُمُعَاتِ، وَإِسْبَاغِ الوُضُوءِ فِي المَكْرُوهَاتِ، وَانْتِظَارِ الصَّلاةِ بَعْدَ الصَّلَاةِ، وَمَنْ يُحَافِظْ عَلَيْهِنَّ عَاشَ بِخَيْرٍ وَمَاتَ بِخَيْرٍ، وَكَانَ مِنْ ذُنُوبِهِ كَيَوْمِ ولَدَتْهُ أُمُّهُ».
 
 ʿAbdullāh ibn ʿAbbās [p-him]{.hon} narrated that the Messenger of Allāh
-[pbuh]{.hon} said, "My Lord came to me this night in the best image and said: O
+[pbuh]{.hon} said, “My Lord came to me in the most beautiful form and said, ‘O
+Muḥammad!’ I replied, ‘At Your service, my Lord; I am ever ready to obey You.’
+He asked, ‘What are the members of the highest assembly disputing about?’ I
+replied, ‘My Lord, I do not know.’ He then placed His hand between my shoulder
+blades, until I felt its coolness between my breasts. Thereupon, I came to know
+everything between the east and the west. He then said, ‘O Muḥammad!’ I replied,
+‘At Your service; I am ever ready to obey You.’ He asked, ‘What are the members
+of the highest assembly disputing about?’ I replied, ‘They are disputing about
+the deeds that raise one's rank and those that expiate sins. These include
+walking to attend the congregational prayers, performing wuḍūʾ thoroughly despite
+difficult circumstances, and waiting for the next prayer after completing one.
+Whoever consistently observes these deeds will live a good life and die a good
+death, and will be cleansed of his sins as on the day his mother gave birth to
+him.’” [-@abuesa16, vol. 4, p. 230, #3536]
+:::
+
+
+
+<!-- "My Lord came to me this night in the best image and said: O
 Muhammad! Do you know what the highest dwellers of heaven are disputing about? I
 said: 'Yes, regarding the deeds that expiate sins and elevate ranks (in Jannah):
-walking to the congregational prayers, performing wuḍūʾ thoroughly in difficult
-circumstances, and waiting for the next ṣalāh after observing ṣalāh. Whoever
-maintains them (i.e., consistently performs them) will live in goodness, die in
-goodness, and he will be free from all his sins as if he were born anew."
-
-**Source:** Musnad Aḥmad, 3484
-**Grade:** Ṣaḥīḥ
+walking to the congregational prayers, performing _wuḍūʾ_ thoroughly in
+difficult circumstances, and waiting for the next _ṣalāh_ after observing
+_ṣalāh_. Whoever maintains them (i.e., consistently performs them) will live in
+goodness, die in goodness, and he will be free from all his sins as if he were
+born anew."[-@ahmad, vol. 5, pp. 437--8, #3484] -->
 
 
 ::: hadith

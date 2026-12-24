@@ -15,7 +15,6 @@ He said, "The Messenger of Allāh [pbuh]{.hon} said, 'Complete,
 complete, complete.'"
 
 **Source:** Jamiʿ Al-Tirmidhī, 586
-
 **Grade:** Ḥasan by Shaykh al-Albānī
 
 Note: This Ṣalāh is prayed after the sun has risen to the height of a
@@ -45,7 +44,6 @@ of Allāh [pbuh]{.hon} said, "Whoever purifies himself at home, then
 goes to Masjid Quba and prays in it, he will have the reward of 'Umrah."
 
 **Source:** Sunan Ibn Mājah, 1412
-
 **Grade:** Ṣaḥīḥ by Shaykh al-Albānī
 
 [عَنْ عَائِشَةَ رضي الله عنها، قَالَتْ: يَا رَسُولَ اللَّهِ، هَلْ عَلَى النِّسَاءِ جِهَادٌ؟ فَقَالَ ﷺ:
@@ -57,7 +55,6 @@ replied, "Yes, they must perform a jihad in which there is no fighting:
 Hajj and 'Umrah."
 
 **Source:** Sunan Ibn Mājah, 2901
-
 **Grade:** Ṣaḥīḥ by Shaykh al-Albānī
 
 [عَنْ رَسُولِ اللَّهِ (ﷺ) قَالَ: \"مَنْ غَدَا إِلَى الْمَسْجِدِ لَا يُرِيدُ إِلَّا أَنْ يَتَعَلَّمَ خَيْرًا أَوْ

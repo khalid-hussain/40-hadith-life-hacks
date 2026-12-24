@@ -14,7 +14,9 @@ when he finishes his prayer, he has been cleansed of his sins."
 
 Grade: Ḥasan by Shaykh al-Albānī
 
-**Supporting Narration**
+
+
+## Supporting Narration {.unnumbered}
 
 [عَنِ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ الْعَبْدَ إِذَا قَامَ
 يُصَلِّي، أُتِيَ بِذُنُوبِهِ، فَوُضِعَتْ عَلَى رَأْسِهِ أَوْ عَاتِقِهِ، فَكُلَّمَا رَكَعَ أَوْ سَجَدَ تَسَاقَطَتْ

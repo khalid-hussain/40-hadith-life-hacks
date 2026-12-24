@@ -30,6 +30,22 @@ proper intention, the smallest of deeds can be turned into mountains.
 Imam Ibn Rajab al-Ḥanbalī [m-him]{.hon} quotes ʿAbdullāh ibn al-Mubārak, "How
 many a small deed is magnified by its intention, and how many a great deed is
 diminished by its intention!"[-@jami3ulum, vol. 1, p. 71]
+Imam Ibn Rajab also said, "If someone intends, through eating and drinking, to strengthen
+his body for standing in prayer and fasting, he is rewarded for that. Likewise,
+if he intends, through sleeping at night or during the day, to gain strength for
+his work and worship, his sleep itself becomes an act of worship."[-@lataif, p. 157]
+
+In a similar vain, Imam Ibn Qudāmah [m-him]{.hon} said, "He should intend,
+through eating, to gain strength to obey Allāh Most High, thereby making his
+eating itself an act of obedience, rather than eating merely for
+pleasure."[-@mukhtasarminhaj, p. 71]
+
+
+<!-- Imam Nawawi Sharh Muslim -->
+<!--
+ويتضمن ذلك أن الإنسان إذا فعل شيئًا أصله على الإباحة وقصد به وجه الله تعالى يثاب عليه، وذلك كالأكل بنية التقوي على طاعة الله، والنوم للاستراحة ليقوم إلى العبادة نشيطًا، والاستمتاع بزوجته وجاريته ليكف نفسه وبصره ونحوهما عن الحرام، وليقضي حقها، وليحصل ولدًا صالحًا، وهذا معنى قوله: «وفي بضع أحدكم صدقة».
+-->
+
 
 <!-- TODO ref unclear, amalgamation of quotes -->
 Imam al-Ghazzālī [m-him]{.hon} beautifully said, "A wise person is the one who
@@ -39,10 +55,10 @@ the intention of resting for the sake of performing good deeds. Thus, even the
 mundane becomes worship." \[Ihya 'Ulum al-Din\]
 
 <!-- TODO ref unclear -->
-Imam Ibn Qudamah [m-him]{.hon} said, "A wise believer finds ways to earn rewards
+<!-- Imam Ibn Qudāmah [m-him]{.hon} said, "A wise believer finds ways to earn rewards
 while doing what he would do anyway. He sleeps with the intention of gaining
 strength for worship. He eats with the intention of thanking Allāh. In this way,
-even his rest and food become worship." \[Mukhtasar Minhaj al-Qasidin\]
+even his rest and food become worship." \[Mukhtasar Minhaj al-Qasidin\] -->
 
 This is to show the importance of intention. Any action that is done needs to
 have an intention behind it. Without the proper intention, no matter how great

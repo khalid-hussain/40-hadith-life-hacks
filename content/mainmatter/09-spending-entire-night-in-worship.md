@@ -25,31 +25,35 @@ is as if he has performed prayers the whole night.'" -->
 
 ## Supporting Narrations {.unnumbered}
 
-[وفي رواية الترمذي عَنْ عُثْمَانَ بْنِ عَفَّانَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه
-وسلم ‏ \"‏ مَنْ شَهِدَ الْعِشَاءَ فِي جَمَاعَةٍ كَانَ لَهُ قِيَامُ نِصْفِ لَيْلَةٍ وَمَنْ صَلَّى الْعِشَاءَ
-وَالْفَجْرَ فِي جَمَاعَةٍ كَانَ لَهُ كَقِيَامِ لَيْلَةٍ ‏\"]{dir="rtl"}
+::: hadith
+عَنْ عُثْمَانَ بْنِ عَفَّانَ، قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «مَنْ شَهِدَ العِشَاءَ فِي جَمَاعَةٍ، كَانَ لَهُ قِيَامُ نِصْفِ لَيْلَةٍ، وَمَنْ صَلَّى العِشَاءَ وَالفَجْرَ فِي جَمَاعَةٍ، كَانَ لَهُ كَقِيَامِ لَيْلَةٍ».
 
-[]{dir="ltr"}
+In another narration, ʿUthmān Ibn ʿAffān [p-him]{.hon} reported that Allāh's
+Messenger [pbuh]{.hon} said, "Whoever attends ʿIshāʾ (Ṣalāh) in congregation,
+then he has [the reward as if he had] stood half of the night. And whoever prays
+ʿIshāʾ and Fajr in congregation, then he has [the reward as if he had] stood the
+entire night (in prayer)."[-@abuesa16, vol. 1, p. 414, #221]
+:::
 
-In another narration,ʿUthmān Ibn ʿAffān [p-him]{.hon} said
-that Allāh\'s Messenger [pbuh]{.hon} said, "Whoever attends ʿIshāʾ
-(Ṣalāh) in congregation, then he has (the reward as if he had) stood
-half of the night. And whoever prays ʿIshāʾ and Fajr in congregation,
-then he has (the reward as if he had) stood the entire night (in
-prayer)."
+Imam Ibn al-Qayyim [m-him]{.hon} commenting on this said, "Therefore, someone
+who performs the ʿIshāʾ and Fajr prayers in congregation, without offering any
+night prayers, receives a reward equivalent to that of someone who spends the
+entire night in prayer. If the latter also performs these two prayers in
+congregation, he earns both the actual reward of praying throughout the night
+and the additional reward promised for performing the two prayers in
+congregation. On the other hand, someone who performs these two prayers
+individually but spends the night in prayer is like someone who performs them in
+congregation and then sleeps at home---provided, of course, that the prayer
+offered individually is valid."[-@manarmunif, p. 22]
 
-**Source:** Jāmiʿ Al-Tirmidhī, 221
-**Grade:** Ṣaḥīḥ by Imām al-Tirmidhī
-
-Imām Ibn al-Qayyim [m-him]{.hon} commenting on this said,
-"Therefore, the one who prays these prayers in congregation has the
-reward of one who prayed the whole night. If this person prays these two
-prayers in congregation and also prays by night, he receives both the
-rewards of actually praying the night and the equivalent reward again.
-If this person prays those two prayers by himself but prays the night
-prayer, he will get the same reward as a person who had prayed in
-congregation but slept the night." \[al-Manār al-Munīf\]
-
+<!-- OLD TRANSLATION -->
+<!-- Imām Ibn al-Qayyim [m-him]{.hon} commenting on this said, "Therefore, the one
+who prays these prayers in congregation has the reward of one who prayed the
+whole night. If this person prays these two prayers in congregation and also
+prays by night, he receives both the rewards of actually praying the night and
+the equivalent reward again. If this person prays those two prayers by himself
+but prays the night prayer, he will get the same reward as a person who had
+prayed in congregation but slept the night." [al-Manār al-Munīf\] -->
 
 ::: hadith
 عَنْ أَبِي هُرَيْرَةَ : أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ: «لَوْ يَعْلَمُ النَّاسُ مَا فِي النِّدَاءِ وَالصَّفِّ الْأَوَّلِ، ثُمَّ لَمْ يَجِدُوا إِلَّا أَنْ يَسْتَهِمُواْ عَلَيْهِ لَاسْتَهَمُواْ، وَلَوْ يَعْلَمُونَ مَا فِي التَّهْجِيرِ لَاسْتَبَقُواْ إِلَيْهِ، وَلَوْ يَعْلَمُونَ مَا فِي الْعَتَمَةِ وَالصُّبْحِ، لَأَتَوْهُمَا وَلَوْ حَبْوًا».

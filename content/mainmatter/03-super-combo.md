@@ -38,10 +38,6 @@ deeds) are combined will certainly enter Jannah." -->
 
 
 
-
-
-
-
 ## Supporting Narration {.unnumbered}
 
 ::: hadith

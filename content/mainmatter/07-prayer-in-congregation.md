@@ -12,21 +12,13 @@ the prayer offered alone."[-@bukhari, vol. 1, p. 352, #645; -@muslim, vol. 2, p.
 
 
 
-
-## Supporting Narration
+## Supporting Narration {.unnumbered}
 
 ::: hadith
-
-
-:::
-
-[عَنْ أُبَيِّ بْنِ كَعْبٍ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: \"صَلَاةُ الرَّجُلِ مَعَ الرَّجُلِ أَزْكَى مِنْ صَلَاتِهِ
-وَحْدَهُ، وَصَلَاةُهُ مَعَ رَجُلَيْنِ أَزْكَى مِنْ صَلَاتِهِ مَعَ رَجُلٍ، وَمَا كَثُرَ فَهُوَ أَحَبُّ إِلَى اللَّهِ عَزَّ
-وَجَلَّ.\"]{dir="rtl"}
+عن أُبَيِّ بْنِ كَعْبٍ، قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «...وإنّ صلاةَ الرجل مع الرجل أزكى من صلاتِه وحدَه، وصلاتَه مع الرجلَين أزكى من صلاتِه مع الرجل، وما كَثُرَ فهو أحبُّ إلى الله تعالى».
 
 Ubayy ibn Kaʿb [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon}
-said, "A man's prayer with one other man is better than his praying alone, and
-a man's prayer with two other men is better than his praying with one. The more
-there are, the more beloved that is to Allāh, the Almighty and Majestic."
-
-Sunan Abī Dāwūd, 554
+said, "...A man's prayer with one other man is better than his praying alone,
+and a man's prayer with two other men is better than his praying with one. The
+more there are, the more beloved that is to Allāh, the Almighty and
+Majestic."[-@abudawud, vol. 2, pp. 421--2, #551]

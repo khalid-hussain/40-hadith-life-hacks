@@ -20,7 +20,7 @@ them would obliterate his sin and the second one would raise his status." -->
 
 
 
-## Supporting Narration
+## Supporting Narration {.unnumbered}
 
 [عَنْ أَبِي أُمَامَةَ (رضي الله عنه) قَالَ: قَالَ رَسُولُ اللَّهِ (ﷺ): \"مَنْ خَرَجَ مِنْ بَيْتِهِ
 يُرِيدُ الصَّلَاةَ الْمَكْتُوبَةَ، كَانَ لَهُ أَجْرُ الْحَاجِّ، وَمَنْ خَرَجَ إِلَى التَّطَوُّعِ، كَانَ لَهُ أَجْرُ
