@@ -29,21 +29,31 @@ be forgiven."[-@bukhari, vol. 1, p. 474, #910]
 :::
 
 
-[عَنْ أَوْسِ بْنِ أَوْسٍ الثَّقَفِيِّ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: \"مَنِ اغْتَسَلَ يَوْمَ الجُمُعَةِ غُسْلًا
-كَامِلًا، ثُمَّ بَكَّرَ وَابْتَكَرَ، وَمَشَى وَلَمْ يَرْكَبْ، وَدَنَا مِنَ الْإِمَامِ فَاسْتَمَعَ وَلَمْ يَلْغُ، كَانَ
-لَهُ بِكُلِّ خُطْوَةٍ أَجْرُ صِيَامِ سَنَةٍ وَقِيَامِهَا.\"]{dir="rtl"}
+::: hadith
+عَنْ أَوْسِ بْنِ أَوْسٍ الثَّقَفِي قَالَ: سَمِعْتُ رَسُولَ اللهِ صلى الله عليه وسلم يقول: «مَنْ غَسَلَ يَوْمَ الجُمُعَةِ وَاغْتَسَلَ، ثُمَّ بَكَّرَ وَابْتَكَرَ، وَمَشَى وَلَمْ يَرْكَبْ، وَدَنَا مِنَ الإِمَامِ فَاسْتَمَعَ وَلَمْ يَلْغُ، كَانَ لَهُ بِكُلِّ خُطْوَةٍ عَمَلُ سَنَةٍ أَجْرُ صِيَامِهَا وَقِيَامِهَا».
 
-Aws bin Aws Ath-Thaqafi ([m-him]{.hon}) narrated that the Messenger of Allāh
+Aws ibn Aws al-Thaqafī [m-him]{.hon} reported: I heard the Messenger of Allāh
+[pbuh]{.hon} say, “Whoever washes himself and performs ghusl on Friday, then
+sets out early and arrives early, walks rather than rides, sits close to the
+imam, listens attentively, and refrains from idle talk will receive, for every
+step he takes, the reward of a whole year's deeds—equivalent to fasting
+throughout the year and spending its nights in prayer.”[-@abudawud, vol. 2, pp.
+284--5, #345]
+:::
+
+<!-- Aws ibn Aws al-Thaqafī [m-him]{.hon} narrated that the Messenger of Allāh
 [pbuh]{.hon} said, "Whoever performs a complete ghusl on Friday, then goes early
 for the khutbah, walking and not riding, sits close to the imam, listens
 attentively, and does not engage in idle talk, then for every step he takes
 towards the khutbah, he receives the reward of fasting and praying for a whole
-year."
+year." -->
 
-**Source:** Musnad Aḥmad, 16340
-**Grade:** Ṣaḥīḥ by Shuʿayb al-Arnaʾūṭ
+Al-Mullā ʿAlī al-Qārī [m-him]{.hon} said, “Some people of knowledge said, 'We
+have not heard of any authentic _ḥadīth_ in the Sharīʿah that promises a reward
+comparable to this.' In other words, one should be all the more diligent in
+performing the deed in order to attain the promised reward.”[-@mirqat, vol. 3,
+p. 437, under the explanation of _ḥadīth_ #1388.]
 
-Al-Mullā ʿAlī al-Qārī ([m-him]{.hon}) said, "The people of
-knowledge say, 'We do not know of a hadith of the Prophet
-[pbuh]{.hon} which has more reward than this hadith.'" \[Mirqāt
-al-Mafātīḥ\]
+<!-- Al-Mullā ʿAlī al-Qārī [m-him]{.hon} said, "The people of knowledge say, 'We do
+not know of a hadith of the Prophet [pbuh]{.hon} which has more reward than this
+hadith.'" -->

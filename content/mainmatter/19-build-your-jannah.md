@@ -25,26 +25,20 @@ Al-Nuʿmān ibn Sālim said, "I have never abandoned them since I heard them fro
 
 ## Supporting Narrations {.unnumbered}
 
-[عَنْ عَائِشَةَ رضي الله عنها، قَالَتْ: قَالَ رَسُولُ اللَّهِ ﷺ: \"مَنْ ثَابَرَ عَلَى ثِنْتَيْ عَشْرَةَ
-رَكْعَةً مِنَ السُّنَّةِ، بَنَى اللَّهُ لَهُ بَيْتًا فِي الْجَنَّةِ، أَرْبَعِ رَكَعَاتٍ قَبْلَ الظُّهْرِ، وَرَكْعَتَيْنِ
-بَعْدَهَا، وَرَكْعَتَيْنِ بَعْدَ الْمَغْرِبِ، وَرَكْعَتَيْنِ بَعْدَ الْعِشَاءِ، وَرَكْعَتَيْنِ قَبْلَ
-الْفَجْرِ\".]{dir="rtl"}
+::: 
+عَنْ عَائِشَةَ، قَالَتْ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «مَنْ ثَابَرَ عَلَى ثِنْتَيْ عَشْرَةَ رَكْعَةً مِنَ السُّنَّةِ، بَنَى اللهُ لَهُ بَيْتًا فِي الجَنَّةِ: أَرْبَعِ رَكَعَاتٍ قَبْلَ الظُّهْرِ، وَرَكْعَتَيْنِ بَعْدَهَا، وَرَكْعَتَيْنِ بَعْدَ المَغْرِبِ، وَرَكْعَتَيْنِ بَعْدَ العِشَاءِ، وَرَكْعَتَيْنِ قَبْلَ الفَجْرِ».
 
-ʿĀʾishah [رضي الله عنها]{dir="rtl"} narrated that Allāh\'s Messenger
-[pbuh]{.hon} said, "Whoever is consistent in praying twelve rakʿāt
-of Sunnah, Allāh will build a house for him in Jannah:
+ʿĀʾishah [p-her]{.hon} narrated that Allāh's Messenger [pbuh]{.hon} said,
+"Whoever is consistent in praying twelve _rakʿahs_ of Sunnah, Allāh will build a
+house for him in Jannah:
 
-- Four rakʿāt before Ẓuhr,
+- Four rakʿāt before Ẓuhr;
+- Two rakʿāt after it;
+- Two rakʿāt after Maghrib;
+- Two rakʿāt after ʿIshāʾ; and
+- Two rakʿāt before Fajr."[-@abuesa16, vol. 1, p. 523, #416]
+:::
 
-- Two rakʿāt after it,
-
-- Two rakʿāt after Maghrib,
-
-- Two rakʿāt after ʿIshāʾ, and
-
-- Two rakʿāt before Fajr.\"
-
-**Source:** Jāmiʿ Al-Tirmidhī, 414
 
 
 ::: hadith

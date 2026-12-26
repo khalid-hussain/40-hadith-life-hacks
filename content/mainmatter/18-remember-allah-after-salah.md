@@ -43,16 +43,11 @@ are as abundant as the foam of the sea."
 **Source:** Ṣaḥīḥ Muslim, 597a
 
 
+::: hadith
+عَنْ أَبِي أُمَامَةَ، قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «مَنْ قَرَأَ آيَةَ الْكُرْسِيِّ دُبُرَ كُلِّ صَلَاةٍ مَكْتُوبَةٍ لَمْ يَمْنَعْهُ مِنْ دُخُولِ الْجَنَّةِ، إِلَّا الْمَوْتُ».
 
-
-[عَنْ أَبِي أُمَامَةَ رَضِيَ اللَّهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: \"مَنْ قَرَأَ آيَةَ الْكُرْسِيِّ دُبُرَ
-كُلِّ صَلاَةٍ مَكْتُوبَةٍ لَمْ يَمْنَعْهُ مِنْ دُخُولِ الْجَنَّةِ إِلَّا أَنْ يَمُوتَ\".]{dir="rtl"}
-
-Abū Umāmah [p-him]{.hon} reported that the Messenger of
-Allāh [pbuh]{.hon} said, "Whoever recites Āyat al-Kursī after every
-obligatory ṣalāh, nothing will prevent him from entering Jannah except
-death."
-
-**Source**: al-Muʿjam al-Kabīr, 7406
-
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
+Abū Umāmah [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon} said,
+"Whoever recites Āyat al-Kursī after every obligatory _ṣalāh_, nothing will
+prevent him from entering Jannah except death."[-@mu3jam_kabir, vol. 6, pp.
+1968--9, #7532]
+:::
