@@ -12,15 +12,14 @@ entire year."[-@muslim, vol. 3, p. 378, #1187]
 
 ## Supporting Narration {.unnumbered}
 
-[عَنْ ثَوْبَانَ رَضِيَ اللَّهُ عَنْهُ أَنَّ النَّبِيَّ ﷺ قَالَ: صِيَامُ شَهْرِ رَمَضَانَ بِعَشْرَةِ أَشْهُرٍ، وَصِيَامُ
-سِتَّةِ أَيَّامٍ بَعْدَهُ بِشَهْرَيْنِ، فَذَلِكَ صِيَامُ السَّنَةِ.]{dir="rtl"}
+::: hadith
+عَنْ ثَوْبَانَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ: «مَنْ صَامَ رَمَضَانَ فَشَهْرٌ بِعَشَرَةِ أَشْهُرٍ، وَصِيَامُ سِتَّةِ أَيَّامٍ بَعْدَ الْفِطْرِ فَذَلِكَ تَمَامُ صِيَامِ السَّنَةِ».
 
 Thawbān [p-him]{.hon} reported that the Prophet [pbuh]{.hon} said, "The fast of
 Ramaḍān is like fasting for ten months, and fasting six days of Shawwāl is like
-fasting for two months. Together, it is like fasting for the entire year."
-
-**Source:** Musnad Aḥmad, 22412
-**Grade:** Ṣaḥīḥ by Shuʿayb al-Arnaʾūṭ
+fasting for two months. Together, it is like fasting for the entire
+year."[-@ahmad, vol. 37, p. 94, #22412]
+:::
 
 Imām an-Nawawī [m-him]{.hon} explains, "Scholars have explained that it is like
 observing a year of fasting because the reward of one\'s good deeds are

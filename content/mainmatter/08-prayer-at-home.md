@@ -69,7 +69,7 @@ under the eyes of people."
 ::: hadith
 عَنْ عَائِشَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ: «رَكْعَتَا الْفَجْرِ خَيْرٌ مِنَ الدُّنْيَا وَمَا فِيهَا».
 
-ʿĀ'ishah [rad-f]{.hon} reported that the Prophet [pbuh]{.hon} said, "The two
+ʿĀ'ishah [p-her]{.hon} reported that the Prophet [pbuh]{.hon} said, "The two
 _rakʿat_ of Fajr (Sunnah) are better than the world and all that it
 contains."[-@muslim, vol. 2, pp. 462--3, #726]
 :::

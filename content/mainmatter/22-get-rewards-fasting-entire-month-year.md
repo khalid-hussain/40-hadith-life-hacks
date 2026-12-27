@@ -28,61 +28,69 @@ of worship and the Sunnah is based on moderation and consistency.
 
 ## Supporting Narrations {.unnumbered}
 
-[عَنْ مُوسَى بْنِ طَلْحَةَ، قَالَ سَمِعْتُ أَبَا ذَرٍّ، يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم
-‏\"‏ يَا أَبَا ذَرٍّ إِذَا صُمْتَ مِنَ الشَّهْرِ ثَلاَثَةَ أَيَّامٍ فَصُمْ ثَلاَثَ عَشْرَةَ وَأَرْبَعَ عَشْرَةَ وَخَمْسَ
-عَشْرَةَ ‏\"‏]{dir="rtl"}
 
-Abū Dharr [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon}
-said, "If you want to observe fasting on three days in a month, then fast on the
-thirteenth, fourteenth, and fifteenth of the (lunar) month."
+::: hadith
+عَنْ أَبِي ذَرٍّ قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «يَا أَبَا ذَرٍّ، إِذَا صُمْتَ مِنَ الشَّهْرِ ثَلَاثَةَ أَيَّامٍ فَصُمْ ثَلَاثَ عَشْرَةَ، وَأَرْبَعَ عَشْرَةَ، وَخَمْسَ عَشْرَةَ».
 
-**Source:** Jāmiʿ Al-Tirmidhī, 761
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
-
-[عَنْ جَرِيرِ بْنِ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ صِيَامُ ثَلاَثَةِ
-أَيَّامٍ مِنْ كُلِّ شَهْرٍ صِيَامُ الدَّهْرِ وَأَيَّامُ الْبِيضِ صَبِيحَةَ ثَلاَثَ عَشْرَةَ وَأَرْبَعَ عَشْرَةَ وَخَمْسَ
-عَشْرَة]{dir="rtl"}َ ‏\"‏ ‏
-
-It was narrated from Jarīr ibn ʿAbdillāh [p-him]{.hon} that the Prophet
-[pbuh]{.hon} said, "Fasting 3 days of each month is fasting for a lifetime, and
-the shining days of al-Bīḍ: the thirteenth, fourteenth and fifteenth."
-
-**Source:** Sunan al-Nasāʾī, 2420
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
-
-
-[عَنْ حَفْصَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَصُومُ ثَلاَثَةَ أَيَّامٍ مِنَ الشَّهْرِ
-الاِثْنَيْنِ وَالْخَمِيسِ وَالاِثْنَيْنِ مِنَ الْجُمُعَةِ الأُخْرَى ‏.‏]{dir="rtl"}
-
-Ḥafṣah [رضي الله عنها]{dir="rtl"} narrated that Allāh's Messenger [pbuh]{.hon}
-used to fast three days every month: Monday, Thursday, and Monday in the next
-week.
-
-**Source:** Sunan Abī Dāwūd, 2451
-**Grade:** Ḥasan by Shaykh al-Albānī
+Abū Dharr [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon} said
+to him, "O Abū Dharr, if you wish to fast three days each [lunar] month, then
+fast on the thirteenth, fourteenth, and fifteenth."[-@abuesa16, vol. 2, p. 124,
+#773]
+:::
 
 
 
-[عَنْ مَوْلَى أُسَامَةَ بْنِ زَيْدٍ أَنَّهُ انْطَلَقَ مَعَ أُسَامَةَ إِلَى وَادِي الْقُرَى فِي طَلَبِ مَالٍ لَهُ
-فَكَانَ يَصُومُ يَوْمَ الاِثْنَيْنِ وَيَوْمَ الْخَمِيسِ فَقَالَ لَهُ مَوْلاَهُ لِمَ تَصُومُ يَوْمَ الاِثْنَيْنِ وَيَوْمَ
-الْخَمِيسِ وَأَنْتَ شَيْخٌ كَبِيرٌ فَقَالَ إِنَّ نَبِيَّ اللَّهِ صلى الله عليه وسلم كَانَ يَصُومُ يَوْمَ
-الاِثْنَيْنِ وَيَوْمَ الْخَمِيسِ وَسُئِلَ عَنْ ذَلِكَ فَقَالَ ‏ \"‏ إِنَّ أَعْمَالَ الْعِبَادِ تُعْرَضُ يَوْمَ
-الاِثْنَيْنِ وَيَوْمَ الْخَمِيسِ ‏]{dir="rtl"}
+<!-- "If you want to observe fasting on three days in a month, then fast on the
+thirteenth, fourteenth, and fifteenth of the (lunar) month." -->
 
-The client of Usāmah ibn Zayd [p-him]{.hon} said that he went along with Usāmah
+::: hadith
+عَنْ جَرِيرِ بْنِ عَبْدِ اللهِ الْبَجَلِيِّ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ: «صِيَامُ ثَلَاثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ صِيَامُ الدَّهْرِ، وَأَيَّامُ الْبِيضِ صَبِيحَةَ ثَلَاثَ عَشْرَةَ وَأَرْبَعَ عَشْرَةَ وَخَمْسَ عَشْرَةَ».
+
+Jarīr ibn ʿAbdillāh al-Bajallī [p-him]{.hon} reported that the Prophet
+[pbuh]{.hon} said, "Fasting three days each month is equivalent to fasting for a
+lifetime. These are the White Days (_Ayyām al-Bīḍ_): the thirteenth, fourteenth
+and fifteenth of each lunar month."[-@nasaiik, vol. 4, p. 241, #2936]
+:::
+
+<!-- "Fasting 3 days of each month is fasting for a lifetime, and the shining days of
+al-Bīḍ: the thirteenth, fourteenth and fifteenth." -->
+
+
+::: hadith
+عَنْ حَفْصَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَصُومُ ثَلَاثَةَ أَيَّامٍ مِنْ كُلِّ شَهْرٍ: يَوْمَ الِاثْنَيْنِ، وَيَوْمَ الْخَمِيسِ، وَيَوْمَ الِاثْنَيْنِ مِنَ الْجُمُعَةِ الْأُخْرَى.
+
+Ḥafṣah, the wife of the Prophet [pbuh]{.hon}, reported that he used to fast
+three days each month: Monday, Thursday, and the following Monday.[-@ahmad, vol.
+44, p. 60, #26460]
+:::
+
+<!-- Ḥafṣah [p-her]{.hon} narrated that Allāh's Messenger [pbuh]{.hon} used to fast
+three days every month: Monday, Thursday, and Monday in the next week. -->
+
+::: hadith
+عَنْ مَوْلَى أُسَامَةَ بْنِ زَيْدٍ، أَنَّهُ انْطَلَقَ مَعَ أُسَامَةَ إِلَى وَادِي الْقُرَى يَطْلُبُ مَالًا لَهُ، وَكَانَ يَصُومُ يَوْمَ الِاثْنَيْنِ وَيَوْمَ الْخَمِيسِ، فَقَالَ لَهُ مَوْلَاهُ: لِمَ تَصُومُ يَوْمَ الْإِثْنَيْنِ وَيَوْمَ الْخَمِيسِ، وَأَنْتَ شَيْخٌ كَبِيرٌ قَدْ رَقَقْتَ؟! قَالَ: إِنَّ رَسُولَ اللهِ صلى الله عليه وسلم كَانَ يَصُومُ يَوْمَ الِاثْنَيْنِ وَيَوْمَ الْخَمِيسِ، فَسُئِلَ عَنْ ذَلِكَ، فَقَالَ: «إِنَّ أَعْمَالَ النَّاسِ تُعْرَضُ يَوْمَ الِاثْنَيْنِ وَيَوْمَ الْخَمِيسِ».
+
+The client of Usāmah ibn Zayd [p-him]{.hon} reported that he once accompanied
+Usāmah to Wādī al-Qurá to attend to some of his property. Usāmah would fast on
+Mondays and Thursdays. His client asked him, “Why do you fast on Mondays and
+Thursdays when you are so old and frail?”
+
+Usāmah replied, "The Messenger of Allāh [pbuh]{.hon} used to fast on Mondays and
+Thursdays. When he was asked why, he said, 'The deeds of people are presented on
+Mondays and Thursdays.'"[-@ahmad, vol. 36, p. 76, #21744]
+:::
+
+<!-- The client of Usāmah ibn Zayd [p-him]{.hon} said that he went along with Usāmah
 to Wādī al-Qurá in pursuit of his camels. He would fast on Monday and Thursday.
 His client said to him, "Why do you fast on Monday and Thursday, while you are
 an old man?" He said, "The Prophet of Allāh [pbuh]{.hon} used to fast on Monday
 and Thursday. When he was asked about it, he said, 'The works of the servants
-(of Allāh) are presented (to Allāh) on Monday and Thursday.'"
-
-**Source:** Sunan Abī Dāwūd, 2436
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
+(of Allāh) are presented (to Allāh) on Monday and Thursday.'" -->
 
 [Note]{.smallcaps}: Combining the different _aḥādīth_, scholars say that a
-person can fast any 3 days of the month and the best of these days to fast are
-the White Days (thirteenth, fourteenth, and fifteenth of the lunar month). If a
-person has to choose, then it is best to fast on Mondays and Thursdays. This is
-because if a person fasts on Mondays and Thursdays each week, it would result in
-fasting eight days every month, hence having done both: fasted on Mondays and
-Thursdays as well as fasted three days of the month.
+person can fast any three days of the month and the best of these days to fast
+are the White Days (thirteenth, fourteenth, and fifteenth of the lunar month).
+If a person has to choose, then it is best to fast on Mondays and Thursdays.
+This is because if a person fasts on Mondays and Thursdays each week, it would
+result in fasting eight days every month, hence having done both: fasted on
+Mondays and Thursdays as well as fasted three days of the month.

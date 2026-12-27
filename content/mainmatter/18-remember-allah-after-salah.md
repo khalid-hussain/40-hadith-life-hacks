@@ -22,23 +22,22 @@ have mercy on him.'"[-@bukhari, vol. 1, pp. 259--60, #445; -@muslim, vol. 2, p.
 الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، غُفِرَتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ
 الْبَحْرِ.\"]{dir="rtl"}
 
-Abū Hurayrah [p-him]{.hon} reported that the Messenger of
-Allāh [pbuh]{.hon} said, "Whoever glorifies Allāh (saying Subḥān
-Allāh) thirty-three times after every ṣalāh, praises Him (saying
-Alḥamdulillāh) thirty-three times, and magnifies Him (saying Allāhu
-Akbar) thirty-three times, that makes ninety-nine. Then, completing one
-hundred, he says,
+Abū Hurayrah [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon}
+said, "Whoever glorifies Allāh (saying Subḥān Allāh) thirty-three times after
+every ṣalāh, praises Him (saying Alḥamdulillāh) thirty-three times, and
+magnifies Him (saying Allāhu Akbar) thirty-three times, that makes ninety-nine.
+Then, completing one hundred, he says,
 
 [لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ
 قَدِيرٌ]{dir="rtl"}
 
-\'Lā ilāha illa Allāh waḥdahu lā sharīka lah, lahu al-mulku walahu
-al-ḥamdu wa-huwa ʿalā kulli shayʾin qadīr\'
+'Lā ilāha illa Allāh waḥdahu lā sharīka lah, lahu al-mulku walahu al-ḥamdu
+wa-huwa ʿalā kulli shayʾin qadīr'
 
-There is no deity worthy of worship except Allāh alone, without any
-partner. To Him belongs the dominion and to Him belongs all praise, and
-He has power over all things---his sins will be forgiven even if they
-are as abundant as the foam of the sea."
+There is no deity worthy of worship except Allāh alone, without any partner. To
+Him belongs the dominion and to Him belongs all praise, and He has power over
+all things---his sins will be forgiven even if they are as abundant as the foam
+of the sea."
 
 **Source:** Ṣaḥīḥ Muslim, 597a
 

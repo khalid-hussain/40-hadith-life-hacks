@@ -16,31 +16,25 @@ mountain, just as one of you nurtures his young horse or camel."[-@muslim, vol.
 
 ## Supporting Narrations {.unnumbered}
 
-[عَنِ ابْنِ مَسْعُودٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لَقِيتُ إِبْرَاهِيمَ
-لَيْلَةَ أُسْرِيَ بِي فَقَالَ يَا مُحَمَّدُ أَقْرِئْ أُمَّتَكَ مِنِّي السَّلاَمَ وَأَخْبِرْهُمْ أَنَّ الْجَنَّةَ طَيِّبَةُ
-التُّرْبَةِ عَذْبَةُ الْمَاءِ وَأَنَّهَا قِيعَانٌ وَأَنَّ غِرَاسَهَا سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ
-إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ ‏\"‏]{dir="rtl"}
+::: hadith
 
-[]{dir="ltr"}
 
-Ibn Masʿūd [p-him]{.hon} narrated that the Messenger of
-Allāh [pbuh]{.hon} said, "I met Ibrāhīm ([عليه السلام]{dir="rtl"})
-on the Night of Ascension (Miʿrāj), and he said to me, \'O Muḥammad!
-Convey my greetings to your ummah and tell them that Jannah has pure
-soil and sweet water, and that it is a vast plain with plantations. And
-its seedlings are:
+
+:::
+عَنِ ابْنِ مَسْعُودٍ، قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «لَقِيتُ إِبْرَاهِيمَ لَيْلَةَ أُسْرِيَ بِي، فَقَالَ: يَا مُحَمَّدُ، أَقْرِئْ أُمَّتَكَ مِنِّي السَّلَامَ، وَأَخْبِرْهُمْ أَنَّ الجَنَّةَ طَيِّبَةُ التُّرْبَةِ، عَذْبَةُ المَاءِ، وَأَنَّهَا قِيعانٌ، وَأَنَّ غِرَاسَهَا: سُبْحَانَ اللهِ، وَالحَمْدُ لِلهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أكْبرُ».
+
+Ibn Masʿūd [p-him]{.hon} narrated that the Messenger of Allāh [pbuh]{.hon} said,
+"I met Ibrāhīm [s-him]{.hon} on the Night of Ascension (Miʿrāj), and he said to
+me, 'O Muḥammad! Convey my greetings to your ummah and tell them that Jannah has
+pure soil and sweet water, and that it is a vast plain with plantations. And its
+seedlings are:
 
 - Glory be to Allāh - Subḥān-Allāh ([سبحان الله]{dir="rtl"}),
-
 - Praise be to Allāh - Alḥamdulillāh ([الحمد لله]{dir="rtl"}),
+- There is no deity worthy of worship but Allāh - Lā ilāha illa-Allāh ([لا إله إلا الله]{dir="rtl"}), and
+- Allāh is the Greatest - Allāhu Akbar ([الله أكبر]{dir="rtl"}).'"[-@abuesa16, vol. 4, p. 362, #3787]
 
-- There is no deity worthy of worship but Allāh - Lā ilāha illa-Allāh
-  ([لا إله إلا الله]{dir="rtl"}), and
 
-- Allāh is the Greatest - Allāhu Akbar ([الله أكبر]{dir="rtl"}).'"
-
-**Source:** Jamiʿ Al-Tirmidhī, 3462
-**Grade:** Ḥasan by Shaykh al-Albānī
 
 
 
@@ -48,12 +42,11 @@ its seedlings are:
 مَرَّاتٍ بُنِيَ لَهُ قَصْرٌ فِي الْجَنَّةِ وَمَنْ قَرَأَهَا عِشْرِينَ مَرَّةً بُنِيَ لَهُ قَصْرَانِ وَمَنْ قَرَأَهَا
 ثَلَاثِينَ مَرَّةً بُنِيَ لَهُ ثَلَاثٌ]{dir="rtl"}
 
-Abū Hurayrah [p-him]{.hon} narrated that the Messenger of
-Allāh [pbuh]{.hon} said, "Whoever recites ten times, 'Say: He is
-Allāh, the One (Sūrah Ikhlāṣ),' a palace will be built for him in
-Jannah. Whoever recites it twenty times, two palaces will be built for
-him. Whoever recites it thirty times, three palaces will be built for
-him."
+Abū Hurayrah [p-him]{.hon} narrated that the Messenger of Allāh [pbuh]{.hon}
+said, "Whoever recites ten times, 'Say: He is Allāh, the One (Sūrah Ikhlāṣ),' a
+palace will be built for him in Jannah. Whoever recites it twenty times, two
+palaces will be built for him. Whoever recites it thirty times, three palaces
+will be built for him."
 
 **Source:** al-Mu'jam al-Awsaṭ, 281
 **Grade:** Ḥasan by Shaykh al-Albānī.
@@ -61,16 +54,17 @@ him."
 
 
 
-[عَنْ أَبِي أُمَامَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ أَنَا زَعِيمٌ بِبَيْتٍ فِي
-رَبَضِ الْجَنَّةِ لِمَنْ تَرَكَ الْمِرَاءَ وَإِنْ كَانَ مُحِقًّا وَبِبَيْتٍ فِي وَسَطِ الْجَنَّةِ لِمَنْ تَرَكَ الْكَذِبَ
-وَإِنْ كَانَ مَازِحًا وَبِبَيْتٍ فِي أَعْلَى الْجَنَّةِ لِمَنْ حَسَّنَ خُلُقَهُ ‏\"‏ ‏.‏]{dir="rtl"}
+::: hadith
+عَنْ أَبِي أُمَامَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: «أَنَا زَعِيمٌ بِبَيْتٍ فِي رَبَضِ الْجَنَّةِ لِمَنْ تَرَكَ الْمِرَاءَ وَإِنْ كَانَ مُحِقًّا، وَبِبَيْتٍ فِي وَسَطِ الْجَنَّةِ لِمَنْ تَرَكَ الْكَذِبَ وَإِنْ كَانَ مَازِحًا وَبِبَيْتٍ فِي أَعْلَى الْجَنَّةِ لِمَنْ حَسَّنَ خُلُقَهُ».
 
-Abū Umāmah [p-him]{.hon} reported that the Messenger of
-Allāh [pbuh]{.hon} said, "I guarantee a house on the outskirts of
-Jannah for one who leaves arguments even if he is right, and a house in
-the middle of Jannah for one who abandons lies even when joking, and a
-house in the highest part of Jannah for one who makes his character
-excellent."
+Abū Umāmah [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon} said,
+“I guarantee a house on the outskirts of Jannah for whoever gives up arguing,
+even when he is in the right; a house in the middle of Jannah for whoever
+refrains from lying, even in jest; and a house in the highest part of Jannah for
+whoever has excellent manners.”[-@abudawud, vol. 7, pp. 206--7, #4719]
+:::
 
-**Source:** Sunan Abī Dāwūd, 4800
-**Grade:** Ḥasan by al-Albānī
+<!-- "I guarantee a house on the outskirts of Jannah for one who leaves arguments
+even if he is right, and a house in the middle of Jannah for one who abandons
+lies even when joking, and a house in the highest part of Jannah for one who
+makes his character excellent." -->

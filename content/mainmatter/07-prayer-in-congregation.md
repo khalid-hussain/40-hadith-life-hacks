@@ -22,3 +22,4 @@ said, "...A man's prayer with one other man is better than his praying alone,
 and a man's prayer with two other men is better than his praying with one. The
 more there are, the more beloved that is to Allāh, the Almighty and
 Majestic."[-@abudawud, vol. 2, pp. 421--2, #551]
+:::

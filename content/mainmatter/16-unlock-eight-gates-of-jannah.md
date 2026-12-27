@@ -108,10 +108,9 @@ Messenger of Allāh [pbuh]{.hon} said, "Whoever says:
 
 *Radeetu billāhi rabbān, wa bil-islāmi dīnan, wa bi-Muḥammadin rasūlan*
 
-\'I am pleased with Allāh as my Lord, with Islam as my religion, and
+'I am pleased with Allāh as my Lord, with Islam as my religion, and
 with Muhammad as my Messenger,\' Paradise becomes obligatory for him (to
-enter).\"
+enter)."
 
 **Source:** Sunan Abī Dāwūd, 1529
-
 Grade: Ṣaḥīḥ by Shaykh al-Albānī
