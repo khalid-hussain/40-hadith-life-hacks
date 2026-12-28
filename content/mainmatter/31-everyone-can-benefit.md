@@ -21,13 +21,11 @@ desires?" The Prophet [pbuh]{.hon} said, "Do you not see that if he were to
 satisfy his desires with the unlawful, it would be a burden of sin upon him?
 Likewise, if he were to satisfy himself with the lawful, he will have a
 reward."[-@muslim, vol. 3, pp. 194--5, #1019]
-
 :::
 
 
 
 ## Supporting Narrations {.unnumbered}
-
 
 ::: hadith
 عَنْ حُذَيْفَةَ رضي الله عنه عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ: «كُلُّ مَعْرُوفٍ صَدَقَةٌ.»
@@ -36,46 +34,53 @@ Hudhayfah [p-him]{.hon} reported that the Prophet [pbuh]{.hon} said, "Every good
 deed is _ṣadaqah_."[-@muslim00, vol. 3, p. 194, #1018]
 :::
 
-
-
-[عَنْ أَبِي هُرَيْرَةَ (رضي الله عنه) أَنَّ النَّبِيَّ (ﷺ) قَالَ: \"التَّائِهُ الشَّاكِرُ بِمَنْزِلَةِ
-الصَّائِمِ الصَّابِرِ.\"]{dir="rtl"}
+<!-- TODO replaced with supporting narration from hadith 21 -->
+<!-- عَنْ أَبِي هُرَيْرَةَ (رضي الله عنه) أَنَّ النَّبِيَّ (ﷺ) قَالَ: \"التَّائِهُ الشَّاكِرُ بِمَنْزِلَةِ
+الصَّائِمِ الصَّابِرِ."
 
 Abu Hurayrah [p-him]{.hon} narrated that the Prophet [pbuh]{.hon} said, "A
 person who is thankful (to Allāh) after eating gains the equivalence in reward
 to a patient fasting person."
 
 **Source:** Sunan Ibn Mājah, 1764
-**Grade:** Ḥasan by Shaykh al-Albānī
+**Grade:** Ḥasan by Shaykh al-Albānī -->
 
-[عَنْ سَهْلِ بْنِ مُعَاذِ بْنِ أَنَسٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏
-مَنْ أَكَلَ طَعَامًا ثُمَّ قَالَ الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا الطَّعَامَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ
+::: hadith
+عَنْ سِنَانِ بْنِ سَنَّةَ قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «الطَّاعِمُ الشَّاكِرُ لَهُ مِثْلُ أَجْرِ الصَّائِمِ الصَّابِرِ».
+
+Sinān ibn Sannah [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon}
+said, "The one who eats with gratitude receives the same reward as the one who
+fasts with patience."[-@ahmad, vol. 31, p. 354, #19014]
+:::
+
+
+
+[عَنْ سَهْلِ بْنِ مُعَاذِ بْنِ أَنَسٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \"مَنْ أَكَلَ طَعَامًا ثُمَّ قَالَ الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا الطَّعَامَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ
 مِنِّي وَلاَ قُوَّةٍ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ وَمَا تَأَخَّرَ وَمَنْ لَبِسَ ثَوْبًا فَقَالَ الْحَمْدُ لِلَّهِ
 الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ
-ذَنْبِهِ وَمَا تَأَخَّرَ ‏\"‏ ‏.‏]{dir="rtl"}
+ذَنْبِهِ وَمَا تَأَخَّرَ "{dir="rtl"}
 
-Mu\'adh ibn Anas [p-him]{.hon} reported that the Prophet
-[pbuh]{.hon} said, "If anyone eats food and then says:
+Muʿādh ibn Anas [p-him]{.hon} reported that the Prophet [pbuh]{.hon} said, "If
+anyone eats food and then says:
 
 [الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا الطَّعَامَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ
 قُوَّةٍ]{dir="rtl"}
 
-*al-ḥamdu lillāh alladhī aṭʿamanī hādhā wa-razaqanīhi min ghayri ḥawlin
-minnī wa-lā quwwah*
+*al-ḥamdu lillāh alladhī aṭʿamanī hādhā wa-razaqanīhi min ghayri ḥawlin minnī
+wa-lā quwwah*
 
-\'Praise be to Allāh Who has fed me with this food and provided me with
-it through no might and power on my part,\' he will be forgiven his
-former and later sins. If anyone puts on a garment and says:
+'Praise be to Allāh Who has fed me with this food and provided me with it
+through no might and power on my part,' he will be forgiven his former and later
+sins. If anyone puts on a garment and says:
 
 [الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ
 قُوَّةٍ]{dir="rtl"}
 
-*al-ḥamdu lillāh alladhī kasānī hādhā wa-razaqanīhi min ghayri ḥawlin
-minnī wa-lā quwwah*
+*al-ḥamdu lillāh alladhī kasānī hādhā wa-razaqanīhi min ghayri ḥawlin minnī
+wa-lā quwwah*
 
-\'Praise be to Allāh Who has clothed me with this and provided me with
-it through no might and power on my part,\' he will be forgiven his
-former and later sins.\"
+'Praise be to Allāh Who has clothed me with this and provided me with it through
+no might and power on my part,' he will be forgiven his former and later sins."
 
 **Source:** Sunan Abī Dāwūd, 4023
 **Grade:** Ḥasan by Shaykh al-Albānī
@@ -107,18 +112,14 @@ inconvenience them.' So he was admitted into Jannah."[-@muslim, vol. 6, p. 477,
 
 
 
-[عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: \"أَيُّمَا مُؤْمِنٍ أَطْعَمَ مُؤْمِنًا عَلَى
-جُوعٍ، أَطْعَمَهُ اللَّهُ يَوْمَ الْقِيَامَةِ مِنْ ثِمَارِ الْجَنَّةِ، وَأَيُّمَا مُؤْمِنٍ سَقَى مُؤْمِنًا عَلَى ظَمَإٍ،
-سَقَاهُ اللَّهُ يَوْمَ الْقِيَامَةِ مِنَ الرَّحِيقِ الْمَخْتُومِ، وَأَيُّمَا مُؤْمِنٍ كَسَا مُؤْمِنًا عَلَى عُرْيٍ،
-كَسَاهُ اللَّهُ مِنْ خُضْرِ الْجَنَّة]{dir="rtl"}ِ.\"
+::: hadith
+عَنْ أَبِي سَعِيدٍ الخُدْرِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: «أَيُّمَا مُؤْمِنٍ أَطْعَمَ مُؤْمِنًا عَلَى جُوعٍ أَطْعَمَهُ اللَّهُ يَوْمَ القِيَامَةِ مِنْ ثِمَارِ الجَنَّةِ، وَأَيُّمَا مُؤْمِنٍ سَقَى مُؤْمِنًا عَلَى ظَمَإٍ سَقَاهُ اللَّهُ يَوْمَ القِيَامَةِ مِنَ الرَّحِيقِ المَخْتُومِ، وَأَيُّمَا مُؤْمِنٍ كَسَا مُؤْمِنًا عَلَى عُرْيٍ كَسَاهُ اللَّهُ مِنْ خُضْرِ الجَنَّةِ».
 
-Abū Saʿīd al-Khudrī [p-him]{.hon} reported that the
-Messenger of Allāh [pbuh]{.hon} said, \"Whoever feeds a hungry
-believer, Allāh will feed him from the fruits of Jannah on the Day of
-Resurrection. Whoever gives water to a thirsty believer, Allāh will give
-him to drink from the sealed nectar (raḥīq al-makhtūm) on the Day of
-Resurrection. And whoever clothes a believer who is without clothes,
-Allāh will clothe him with the green garments of Jannah.\"
-
-**Source:** Jāmiʿ at-Tirmidhī, 2449
-**Grade:** Ḥasan by Shaykh al-Albānī
+Abū Saʿīd al-Khudrī [p-him]{.hon} reported that the Messenger of Allāh
+[pbuh]{.hon} said, "Whoever feeds a hungry believer, Allāh will feed him from
+the fruits of Jannah on the Day of Resurrection. Whoever gives water to a
+thirsty believer, Allāh will give him to drink from the sealed nectar (raḥīq
+al-makhtūm) on the Day of Resurrection. And whoever clothes a believer who is
+without clothes, Allāh will clothe him with the green garments of
+Jannah."[-@abuesa16, vol. 3, p. 426, #2631]
+:::

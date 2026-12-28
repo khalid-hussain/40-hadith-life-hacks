@@ -81,36 +81,20 @@ immorality) or wronged themselves with evil, remember Allāh...' (Sūrah Āl
 ʿImrān, Q3:135) until the end of the _āyah_." -->
 
 
-
-
-
-
-
-
-
-
-
-
-
+<!-- TODO Fix this -->
 
 ::: hadith
+عَنْ أَبِي سَعِيدٍ الخُدْرِيِّ، قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «مَنْ قَالَ رَضِيتُ بِاللهِ رَبًّا، وَبِا لإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ رَسُولًا، وَجَبَتْ لَهُ الجَنَّةُ».
 
-
+Abū Saʿīd al-Khudrī [p-him]{.hon} reported that the Messenger of Allāh
+[pbuh]{.hon} said, "Whoever says:
 :::
 
-[عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ قَالَ رَضِيتُ
-بِاللَّهِ رَبًّا وَبِالإِسْلاَمِ دِينًا وَبِمُحَمَّدٍ رَسُولاً وَجَبَتْ لَهُ الْجَنَّةُ ‏\"‏ ‏.‏]{dir="rtl"}
+رَضِيتُ بِاللهِ رَبًّا، وَبِا لإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ رَسُولًا
 
-Abū Saʿīd al-Khudrī [p-him]{.hon} reported that the
-Messenger of Allāh [pbuh]{.hon} said, "Whoever says:
+Radeetu billāhi rabbān, wa bil-islāmi dīnan, wa bi-Muḥammadin rasūlan
 
-[رَضِيتُ بِاللَّهِ رَبًّا وَبِالإِسْلاَمِ دِينًا وَبِمُحَمَّدٍ رَسُولاً]{dir="rtl"}
+'I am pleased with Allāh as my Lord, with Islam as my religion, and with
+Muhammad as my Messenger,' Paradise becomes obligatory for him (to
+enter)."[-@abudawud, vol. 3, pp. 382--3, #1522]
 
-*Radeetu billāhi rabbān, wa bil-islāmi dīnan, wa bi-Muḥammadin rasūlan*
-
-'I am pleased with Allāh as my Lord, with Islam as my religion, and
-with Muhammad as my Messenger,\' Paradise becomes obligatory for him (to
-enter)."
-
-**Source:** Sunan Abī Dāwūd, 1529
-Grade: Ṣaḥīḥ by Shaykh al-Albānī

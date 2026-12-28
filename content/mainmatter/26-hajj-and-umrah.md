@@ -23,15 +23,17 @@ his mother gave birth to him."[-@bukhari, vol. 2, p. 60, #1521]
 :::
 
 
-[عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ رضي الله عنه، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: «تَابِعُوا بَيْنَ الْحَجِّ
-وَالْعُمْرَةِ، فَإِنَّهُمَا يَنْفِيَانِ الْفَقْرَ وَالذُّنُوبَ، كَمَا يَنْفِي الْكِيرُ خَبَثَ الْحَدِيدِ وَالذَّهَبِ
-وَالْفِضَّةِ، وَلَيْسَ لِلْحَجِّ الْمَبْرُورِ جَزَاءٌ إِلَّا الْجَنَّةُ»]{dir="rtl"}
+::: hadith
+عَنْ عَبْدِ اللهِ، قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «تَابِعُوا بَيْنَ الْحَجِّ وَالْعُمْرَةِ، فَإِنَّهُمَا يَنْفِيَانِ الْفَقْرَ وَالذُّنُوبَ، كَمَا يَنْفِي الْكِيرُ خَبَثَ الْحَدِيدِ وَالذَّهَبِ وَالْفِضَّةِ، وَلَيْسَ لِلْحَجَّةِ الْمَبْرُورَةِ ثَوَابٌ دُونَ الْجَنَّةِ».
 
-'Abdullah ibn Mas'ud [p-him]{.hon} reported that the
-Messenger of Allāh [pbuh]{.hon} said, "Perform Hajj and 'Umrah
-consecutively, for they remove poverty and sins just as a furnace
-removes impurities from iron, gold, and silver. And an accepted Hajj has
-no reward except Jannah."
+ʿAbdullāh [ibn Masʿūd] [p-him]{.hon} reported that the Messenger of Allāh
+[pbuh]{.hon} said, "Perform Hajj and ʿUmrah successively, for they dispel
+poverty and wipe away sins just as a blacksmith’s bellows remove impurities from
+iron, gold, and silver. And an accepted Hajj has no reward less than
+Jannah."[-@ahmad, vol. 6, p. 185, #3669]
+:::
 
-**Source:** Sunan al-Nasāʾī, 2631
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
+<!-- "Perform Hajj and 'Umrah consecutively, for they remove poverty and sins just as
+a furnace removes impurities from iron, gold, and silver. And an accepted Hajj
+has no reward except Jannah." -->
+

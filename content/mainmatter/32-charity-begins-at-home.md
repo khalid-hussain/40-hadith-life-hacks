@@ -33,13 +33,12 @@ vol. 1, p. 646, #1295]
 :::
 
 
-[عَنْ سَلْمَانَ بْنِ عَامِرٍ رضي الله عنه، قَالَ: قَالَ النَّبِيُّ ﷺ: \"الصَّدَقَةُ عَلَى الْمِسْكِينِ
-صَدَقَةٌ، وَعَلَى ذِي الرَّحِمِ اثْنَتَانِ: صَدَقَةٌ وَصِلَةٌ.\"]{dir="rtl"}
 
-Salmān ibn ʿĀmir [p-him]{.hon} reported that the Prophet
-[pbuh]{.hon} said, "Giving charity to the poor is charity, but giving
-charity to a relative has two rewards: charity and maintaining family
-ties."
+::: hadith
+عَنْ سَلْمَانَ بْنِ عَامِرٍ الضَّبِّيِّ، قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «الصَّدَقَةُ عَلَى الْمِسْكِينِ صَدَقَةٌ، وَعَلَى ذِي الرَّحِمِ اثْنَتَانِ: صِلَةٌ، وَصَدَقَةٌ».
 
-**Source:** Sunan al-Nasāʾī, 2582
-**Grade**: Ṣaḥīḥ by Shaykh al-Albānī
+Salmān ibn ʿĀmir [p-him]{.hon} reported that the Prophet [pbuh]{.hon} said,
+"Giving charity to the poor is charity, but giving charity to a relative has two
+rewards: charity and maintaining family ties."[-@ahmad, vol. 29, pp. 413--4,
+#17877]
+:::
