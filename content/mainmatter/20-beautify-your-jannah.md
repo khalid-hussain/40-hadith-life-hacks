@@ -17,10 +17,6 @@ mountain, just as one of you nurtures his young horse or camel."[-@muslim, vol.
 ## Supporting Narrations {.unnumbered}
 
 ::: hadith
-
-
-
-:::
 عَنِ ابْنِ مَسْعُودٍ، قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «لَقِيتُ إِبْرَاهِيمَ لَيْلَةَ أُسْرِيَ بِي، فَقَالَ: يَا مُحَمَّدُ، أَقْرِئْ أُمَّتَكَ مِنِّي السَّلَامَ، وَأَخْبِرْهُمْ أَنَّ الجَنَّةَ طَيِّبَةُ التُّرْبَةِ، عَذْبَةُ المَاءِ، وَأَنَّهَا قِيعانٌ، وَأَنَّ غِرَاسَهَا: سُبْحَانَ اللهِ، وَالحَمْدُ لِلهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أكْبرُ».
 
 Ibn Masʿūd [p-him]{.hon} narrated that the Messenger of Allāh [pbuh]{.hon} said,
@@ -29,28 +25,23 @@ me, 'O Muḥammad! Convey my greetings to your ummah and tell them that Jannah h
 pure soil and sweet water, and that it is a vast plain with plantations. And its
 seedlings are:
 
-- Glory be to Allāh - Subḥān-Allāh ([سبحان الله]{dir="rtl"}),
-- Praise be to Allāh - Alḥamdulillāh ([الحمد لله]{dir="rtl"}),
-- There is no deity worthy of worship but Allāh - Lā ilāha illa-Allāh ([لا إله إلا الله]{dir="rtl"}), and
-- Allāh is the Greatest - Allāhu Akbar ([الله أكبر]{dir="rtl"}).'"[-@abuesa16, vol. 4, p. 362, #3787]
+- Glory be to Allāh - Subḥān-Allāh ([سبحان الله]{."In-Text Arabic"}),
+- Praise be to Allāh - Alḥamdulillāh ([الحمد لله]{."In-Text Arabic"}),
+- There is no deity worthy of worship but Allāh - Lā ilāha illa-Allāh ([لا إله إلا الله]{."In-Text Arabic"}), and
+- Allāh is the Greatest - Allāhu Akbar ([الله أكبر]{."In-Text Arabic"}).'"[-@abuesa16, vol. 4, p. 362, #3787]
+:::
 
 
 
-
-
-[عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ مَنْ قَرَأَ قُلْ هُوَ اللَّهُ أَحَدٌ عَشْرَ
-مَرَّاتٍ بُنِيَ لَهُ قَصْرٌ فِي الْجَنَّةِ وَمَنْ قَرَأَهَا عِشْرِينَ مَرَّةً بُنِيَ لَهُ قَصْرَانِ وَمَنْ قَرَأَهَا
-ثَلَاثِينَ مَرَّةً بُنِيَ لَهُ ثَلَاثٌ]{dir="rtl"}
+::: hadith
+عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ: «مَنْ قَرَأَ قُلْ هُوَ اللَّهُ أَحَدٌ عَشْرَ مَرَّاتٍ بُنِيَ لَهُ قَصْرٌ فِي الْجَنَّةِ، وَمَنْ قَرَأَهَا عِشْرِينَ مَرَّةً بُنِيَ لَهُ قَصْرَانِ، وَمَنْ قَرَأَهَا ثَلَاثِينَ مَرَّةً بُنِيَ لَهُ ثَلَاثٌ».
 
 Abū Hurayrah [p-him]{.hon} narrated that the Messenger of Allāh [pbuh]{.hon}
 said, "Whoever recites ten times, 'Say: He is Allāh, the One (Sūrah Ikhlāṣ),' a
 palace will be built for him in Jannah. Whoever recites it twenty times, two
 palaces will be built for him. Whoever recites it thirty times, three palaces
-will be built for him."
-
-**Source:** al-Mu'jam al-Awsaṭ, 281
-**Grade:** Ḥasan by Shaykh al-Albānī.
-
+will be built for him."[-@mu3jam_awsat, vol. 1, p. 93, #281]
+:::
 
 
 

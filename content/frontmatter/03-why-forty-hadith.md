@@ -61,14 +61,14 @@ technical issue, rather it is difficult because every _ḥadīth_ is just as
 beautiful and useful as the next. Choosing just 40 gems from the vast sea of
 Sunnah is no easy task, especially for a person like me. One of the special
 gifts the Prophet Muḥammad [pbuh]{.hon} was graced with was _jawāmiʿ al-kalim_
-([جوامع الكلم]{custom-style="In-text Arabic" lang="ar" dir="rtl"})---speech that
-was concise, yet comprehensive and full of meaning. We see scholars and experts
-pen commentaries spanning volumes or teach classes that last months or even
-years, just to explain and extract benefits from a single _ḥadīth_ of the
-Messenger of Allāh [pbuh]{.hon}. I've seen some of my own teachers spend weeks
-extracting multiple benefits in our classes from just a single _ḥadīth_. This
-also led me to appreciate our scholars even more who have worked so hard to
-codify, simplify, and make life so easy for us.
+([جوامع الكلم]{."In-text Arabic"})---speech that was concise, yet comprehensive
+and full of meaning. We see scholars and experts pen commentaries spanning
+volumes or teach classes that last months or even years, just to explain and
+extract benefits from a single _ḥadīth_ of the Messenger of Allāh [pbuh]{.hon}.
+I've seen some of my own teachers spend weeks extracting multiple benefits in
+our classes from just a single _ḥadīth_. This also led me to appreciate our
+scholars even more who have worked so hard to codify, simplify, and make life so
+easy for us.
 
 May Allāh accept and bless all of the works of our scholars, count our meager
 efforts, and make us also a part of the legacy that set out to serve the Sunnah

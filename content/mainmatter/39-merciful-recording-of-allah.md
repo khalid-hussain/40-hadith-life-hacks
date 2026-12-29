@@ -46,13 +46,12 @@ same amount of forgiveness.'"[-@muslim, vol. 7, pp. 53--4, #2784]
 :::
 
 
-[عَنْ عُبَادَةَ بْنِ الصَّامِتِ رضي الله عنه قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: «مَنْ اسْتَغْفَرَ
-لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، كَتَبَ اللَّهُ لَهُ بِكُلِّ مُؤْمِنٍ وَمُؤْمِنَةٍ حَسَنَةً».]{dir="rtl"}
 
-ʿUbādah ibn al-Ṣāmit [p-him]{.hon} reported that the
-Messenger of Allāh [pbuh]{.hon} said, "Whoever seeks forgiveness for
-the believing men and the believing women, Allāh will record for him a
-good deed for every believing man and every believing woman."
+::: hadith
+عَنْ عُبَادَةَ بْنِ الصَّامِتِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ: «مَنِ اسْتَغْفَرَ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ كَتَبَ اللَّهُ لَهُ بِكُلِّ مُؤْمِنٍ وَمُؤْمِنَةٍ حَسَنَةً».
 
-**Source:** al-Muʿjam al-Kabīr, 492
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
+ʿUbādah ibn al-Ṣāmit [p-him]{.hon} reported that the Messenger of Allāh
+[pbuh]{.hon} said, "Whoever seeks forgiveness for the believing men and the
+believing women, Allāh will record for him a good deed for every believing man
+and every believing woman."[-@musnadshamiyin, vol. 3, p. 234, #2155]
+:::

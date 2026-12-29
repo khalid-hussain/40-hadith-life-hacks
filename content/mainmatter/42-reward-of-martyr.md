@@ -24,7 +24,9 @@ martyrdom in Your path and let my death be in the city of Your Messenger
 
 
 
-[عَنْ أَبِي الدَّرْدَاءِ رضي الله عنه، أَنَّ النَّبِيَّ ﷺ قَالَ: \"مَنْ صَلَّى الضُّحَى، وَصَامَ ثَلَاثَةَ
+<!-- TODO come back to this -->
+<!-- This is actually weak and the narrator is different -->
+<!-- [عَنْ أَبِي الدَّرْدَاءِ رضي الله عنه، أَنَّ النَّبِيَّ ﷺ قَالَ: \"مَنْ صَلَّى الضُّحَى، وَصَامَ ثَلَاثَةَ
 أَيَّامٍ مِنْ كُلِّ شَهْرٍ، وَلَمْ يَدَعِ الْوِتْرَ فِي حَضَرٍ وَلَا سَفَرٍ، كُتِبَ لَهُ أَجْرُ
 شَهِيدٍ.\"]{dir="rtl"}
 
@@ -33,18 +35,17 @@ prays al-Ḍuḥā, fasts three days every month, and does not abandon Witr---ne
 while traveling nor at home---will have the reward of a martyr written for him."
 
 **Source:** al-Muʿjam al-Kabīr, 2/241
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
+**Grade:** Ṣaḥīḥ by Shaykh al-Albānī -->
 
-ssssssssss
-[عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو رضي الله عنه، قَالَ: سَمِعْتُ النَّبِيَّ ﷺ يَقُولُ: \"مَن قُتِلَ دُونَ
-مَالِهِ فَهُوَ شَهِيدٌ، وَمَن قُتِلَ دُونَ دِينِهِ فَهُوَ شَهِيدٌ، وَمَن قُتِلَ دُونَ دَمِهِ فَهُوَ شَهِيدٌ، وَمَن
-قُتِلَ دُونَ أَهْلِهِ فَهُوَ شَهِيدٌ.\"]{dir="rtl"}
 
-ʿAbdullāh ibn ʿAmr [p-him]{.hon} reported that the Prophet
-[pbuh]{.hon} said, "Whoever is killed while defending his wealth is a
-martyr, whoever is killed while defending his religion is a martyr,
-whoever is killed while defending his life is a martyr, and whoever is
-killed while defending his family is a martyr."
 
-**Source:** Sunan Abī Dāwūd, 4772\
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
+
+::: hadith
+عَنْ سَعِيدِ بْنِ زَيْدٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قال: «مَنْ قُتِلَ دُونَ مَالِهِ فَهُو شَهِيدٌ، وَمَنْ قُتِلَ دُونَ أَهْلِهِ أَوْ دُونَ دَمِهِ أَوْ دُونَ دِينِهِ فَهُوَ شَهِيدٌ».
+
+ʿAbdullāh ibn ʿAmr [p-him]{.hon} reported that the Prophet [pbuh]{.hon} said,
+"Whoever is killed while defending his wealth is a martyr, whoever is killed
+while defending his religion is a martyr, whoever is killed while defending his
+life is a martyr, and whoever is killed while defending his family is a
+martyr."[-@abudawud, vol. 7, p. 284, #4691]
+:::

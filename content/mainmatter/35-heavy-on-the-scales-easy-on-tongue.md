@@ -130,7 +130,6 @@ the Ever-Living, the Sustainer, and I repent to Him' - his sins will be
 forgiven, even if he had fled from the battlefield."
 
 **Source:** Sunan Abī Dāwūd, 1512
-
 **Grade:** Ṣaḥīḥ by Shaykh al-Albānī
 
 

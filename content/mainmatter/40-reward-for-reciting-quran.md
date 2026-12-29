@@ -1,19 +1,17 @@
 
 # Ḥadīth 40 \| The Reward of Reciting the Quran
 
-[عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: \"مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللَّهِ
-فَلَهُ بِهِ حَسَنَةٌ، وَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا، لَا أَقُولُ: (الم) حَرْفٌ، وَلَكِنْ أَلِفٌ حَرْفٌ،
-وَلَامٌ حَرْفٌ، وَمِيمٌ حَرْفٌ.\"]{dir="rtl"}
+::: hadith
+عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، يَقُولُ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: «مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللَّهِ فَلَهُ بِهِ حَسَنَةٌ، وَالحَسَنَةُ بِعَشْرِ أَمْثَالِهَا، لَا أَقُولُ الم حَرْفٌ، وَلَكِنْ أَلِفٌ حَرْفٌ وَلَامٌ حَرْفٌ وَمِيمٌ حَرْفٌ».
 
-ʿAbdullāh ibn Masʿūd [p-him]{.hon} reported that the
-Messenger of Allāh [pbuh]{.hon} said, "Whoever recites a letter from
-Allāh's Book, he will receive a reward for it, and the reward will be
-multiplied tenfold. I do not say that \'Alif Lām Mīm\' is one letter,
-rather Alif is a letter, Lām is a letter, and Mīm is a letter."
+ʿAbdullāh ibn Masʿūd [p-him]{.hon} reported that the Messenger of Allāh
+[pbuh]{.hon} said, "Whoever recites a letter from Allāh's Book, he will receive
+a reward for it, and the reward will be multiplied tenfold. I do not say that
+'Alif Lām Mīm' is one letter, rather Alif is a letter, Lām is a letter, and Mīm
+is a letter."[-@abuesa16, vol. 4, pp. 34--5, #3151]
+:::
 
-**Source:** Jāmiʿ At-Tirmidhī, 2910
 
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
 
 ## Supporting Narrations {.unnumbered}
 
@@ -41,8 +39,6 @@ one-third of the Quran."[-@bukhari, vol. 4, pp. 366-7, #5015]
 
 
 
-
-
 ::: hadith
 عَنْ عَائِشَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ: «مَثَلُ الَّذِي يَقْرَأُ الْقُرْآنَ، وَهْوَ حَافِظٌ لَهُ، مَعَ السَّفَرَةِ الْكِرَامِ، وَمَثَلُ الَّذِي يَقْرَأُ، وَهْوَ يَتَعَاهَدُهُ، وَهْوَ عَلَيْهِ شَدِيدٌ، فَلَهُ أَجْرَانِ».
 
@@ -54,8 +50,6 @@ difficult, will have a double reward."[-@bukhari, vol. 4, p. 322, #4937;
 :::
 
 
-[عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ (رضي الله عنه) أَنَّ رَسُولَ اللَّهِ (ﷺ) قَالَ: \"مَنْ قَرَأَ
-بِالْآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ.\"]{dir="rtl"}
 
 ::: hadith
 عَنْ أَبِي مَسْعُودٍ رضي الله عنه قَالَ: قَالَ النَّبِيُّ صلى الله عليه وسلم: «مَنْ قَرَأَ بِالْآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ».
@@ -75,29 +69,28 @@ sufficient (and equivalent) enough to encompass all these things."\[Sharḥ Ṣa
 
 
 
+::: hadith
+عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ: «سُورَةٌ مِنَ القُرْآنِ ثَلَاثُونَ آيَةً تَشْفَعُ لِصَاحِبِهَا حَتَّى غُفِرَ لَهُ: {تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ}».
 
-[عَنْ أَبِي هُرَيْرَةَ رضي الله عنه عَنِ النَّبِيِّ ﷺ قَالَ: \"مِنَ الْقُرْآنِ سُورَةٌ ثَلَاثُونَ آيَةً
-شَفَعَتْ لِرَجُلٍ حَتَّى غُفِرَ لَهُ، وَهِيَ: تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ.\"]{dir="rtl"}
-
-Abu Hurayrah [p-him]{.hon} narrated that the Prophet
-[pbuh]{.hon} said, "There is a surah in the Qur'an consisting of
-thirty verses, which interceded for a man until he was forgiven. It is:
-'Tabārak alladhī biyadihi-l-mulk' (i.e., Surah al-Mulk)."
-
-**Source:** Sunan Abī Dāwūd, 1400
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
+Abū Hurayrah [p-him]{.hon} narrated that the Prophet [pbuh]{.hon} said, "There
+is a surah in the Quran consisting of thirty _āyāt_, which intercedes for a man
+until he was forgiven. It is: 'Tabārak alladhī biyadihi-l-mulk' (i.e. Sūrah
+al-Mulk)."[-@abudawud, vol. 3, pp. 315--6, #1393]
+:::
 
 
+::: hadith
+عَنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ، قَالَ: مَنْ قَرَأَ {تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ} [الملك: 1] كُلَّ لَيْلَةٍ مَنَعَهُ اللهُ بِهَا مِنْ عَذَابِ الْقَبْرِ، وَكُنَّا فِي عَهْدِ رَسُولِ اللهِ صلى الله عليه وسلم نُسَمِّيهَا الْمَانِعَةَ، وَإِنَّهَا فِي كِتَابِ اللهِ سُورَةٌ مَنْ قَرَأَ بِهَا فِي كُلِّ لَيْلَةٍ فَقَدْ أَكْثَرَ وَأَطَابَ.
+
+ʿAbdullāh ibn Masʿūd [p-him]{.hon} said, "Whoever recites 'Tabārak alladhī
+biyadihi-l-mulk' (i.e. Sūrah al-Mulk) every night, Allāh will protect him
+through it from the punishment of the grave. During the time of the Messenger of
+Allāh [pbuh]{.hon}, we used to call it \'Al-Māniʿah\' (the one that protects).
+It is a surah in the Book of Allāh, and whoever recites it every night has done
+well and attained goodness."[-@nasaiik, vol. 10, p. 274, #10656]
+:::
 
 
-
-ʿAbdullāh ibn Masʿūd [p-him]{.hon} said, "Whoever recites
-\'Tabārak alladhī biyadihi-l-mulk\' (i.e., Surah al-Mulk) every night,
-Allāh will protect him through it from the punishment of the grave.
-During the time of the Messenger of Allāh [pbuh]{.hon}, we used to
-call it \'Al-Māniʿah\' (the one that protects). It is a surah in the
-Book of Allāh, and whoever recites it every night has done well and
-attained goodness.\" \[Nasā'ī\]
 
 
 
@@ -112,13 +105,6 @@ among those who are with Him."[-@muslim, vol. 7, pp. 63--4, #2797]
 :::
 
 
-[عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ: \"مَا اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللَّهِ
-يَتْلُونَ كِتَابَ اللَّهِ، وَيَتَدَارَسُونَهُ فِيمَا بَيْنَهُمْ، إِلَّا نَزَلَتْ عَلَيْهِمُ السَّكِينَةُ، وَغَشِيَتْهُمُ
-الرَّحْمَةُ، وَحَفَّتْهُمُ الْمَلَائِكَةُ، وَذَكَرَهُمُ اللَّهُ فِيمَنْ
-عِنْدَهُ.\"]{dir="rtl"}[]{dir="ltr"}
-
-
-
 
 ::: hadith
 عَنْ أَبِي أُمَامَةَ الْبَاهِلِيِّ قَالَ: قَالَ رَسُولَ اللهِ صلى الله عليه وسلم: «اقْرَؤُوا الْقُرْآنَ فَإِنَّهُ يَأْتِي يَوْمَ الْقِيَامَةِ شَفِيعًا لِأَصْحَابِهِ...»
@@ -130,17 +116,12 @@ its companions..."[-@muslim, vol. 2, pp. 541--2, #804]
 
 
 
+::: hadith
+عَنْ عَبْدِ اللهِ بْنِ عَمْرٍو، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ: «يُقَالُ لِصَاحِبِ الْقُرْآنِ: اقْرَأْ، وَارْقَ، وَرَتِّلْ كَمَا كُنْتَ تُرَتِّلُ فِي الدُّنْيَا، فَإِنَّ مَنْزِلَتَكَ عِنْدَ آخِرِ آيَةٍ تَقْرَؤُهَا».
 
-
-[عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، أَنَّ النَّبِيَّ ﷺ قَالَ: \"يُقَالُ لِصَاحِبِ الْقُرْآنِ: اقْرَأْ وَارْتَقِ،
-وَرَتِّلْ كَمَا كُنْتَ تُرَتِّلُ فِي الدُّنْيَا، فَإِنَّ مَنْزِلَتَكَ عِنْدَ آخِرِ آيَةٍ
-تَقْرَؤُهَا.\"]{dir="rtl"}
-
-ʿAbdullāh ibn ʿAmr [p-him]{.hon} reported that the Prophet
-[pbuh]{.hon} said, "It will be said to the companion of the Quran:
-Recite and ascend (in ranks in Jannah), and recite in a slow, melodious
-manner as you used to recite in the world. Your position (in Jannah)
-will be at the last verse you recite."
-
-**Source:** Sunan Abī Dāwūd, 1464
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
+ʿAbdullāh ibn ʿAmr [p-him]{.hon} reported that the Prophet [pbuh]{.hon} said,
+"It will be said to the companion of the Quran: Recite and ascend (in ranks in
+Jannah), and recite in a slow, melodious manner as you used to recite in the
+world. Your position (in Jannah) will be at the last verse you recite."[-@ahmad,
+vol. 11, pp. 403--4, #6799]
+:::

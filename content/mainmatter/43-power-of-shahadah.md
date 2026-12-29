@@ -1,23 +1,22 @@
 
 # Ḥadīth 43 \| The Power of The Shahadah
 
-The Shahdah or the Two Testimonies of Faith: To affirm with the heart,
-the tongue, and to have firm faith that there is none worthy of worship
-in truth except Allāh, and that Muhammad [pbuh]{.hon} is the slave
-and Messenger of Allāh.
+The Shahdah or the Two Testimonies of Faith: To affirm with the heart, the
+tongue, and to have firm faith that there is none worthy of worship in truth
+except Allāh, and that Muhammad [pbuh]{.hon} is the slave and Messenger of
+Allāh.
 
 [عَنْ مُعَاذِ بْنِ جَبَلٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ كَانَ آخِرُ
 كَلاَمِهِ لاَ إِلَهَ إِلاَّ اللَّهُ دَخَلَ الْجَنَّةَ ‏\"‏ ‏.‏]{dir="rtl"}
 
-Mu'adh ibn Jabal [p-him]{.hon} reported that the Messenger
-of Allāh [pbuh]{.hon} said, "Whoever's last words are,
+Mu'adh ibn Jabal [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon}
+said, "Whoever's last words are,
 
 [لاَ إِلَهَ إِلاَّ اللَّهُ]{dir="rtl"}
 
 *'Lā ilāha illa Allāh'*
 
-\"There is no deity worthy of worship except Allāh' - will enter
-Jannah."
+"There is no deity worthy of worship except Allāh'---will enter Jannah."
 
 **Source:** Sunan Abī Dāwūd, 3116
 **Grade:** Ṣaḥīḥ by Shaykh al-Albānī
@@ -78,37 +77,27 @@ of Hell."[-@bukhari, vol. 1, p. 40, #44]
 
 
 
-[عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: «إِنَّ اللَّهَ سَيُخَلِّصُ رَجُلًا مِنْ أُمَّتِي
-عَلَى رُءُوسِ الْخَلَائِقِ يَوْمَ الْقِيَامَةِ، فَيَنْشُرُ عَلَيْهِ تِسْعَةً وَتِسْعِينَ سِجِلًّا، كُلُّ سِجِلٍّ مِثْلُ مَدِّ
-الْبَصَرِ، ثُمَّ يَقُولُ: أَتُنْكِرُ مِنْ هَذَا شَيْئًا؟ أَظَلَمَكَ كَتَبَتِي الْحَافِظُونَ؟ فَيَقُولُ: لَا، يَا
-رَبِّ، فَيَقُولُ: بَلَى، إِنَّ لَكَ عِنْدَنَا حَسَنَةً، فَإِنَّهُ لَا ظُلْمَ عَلَيْكَ الْيَوْمَ، فَتُخْرَجُ بِطَاقَةٌ
-فِيهَا: أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، فَيَقُولُ: احْضُرْ وَزْنَكَ،
-فَيَقُولُ: يَا رَبِّ، مَا هَذِهِ الْبِطَاقَةُ مَعَ هَذِهِ السِّجِلَّاتِ؟ فَيُقَالُ: إِنَّكَ لَا تُظْلَمُ، فَتُوضَعُ
-السِّجِلَّاتُ فِي كِفَّةٍ، وَالْبِطَاقَةُ فِي كِفَّةٍ، فَطَاشَتْ السِّجِلَّاتُ، وَثَقُلَتِ الْبِطَاقَةُ، فَلَا يَثْقُلُ
-مَعَ اسْمِ اللَّهِ شَيْءٌ.»]{dir="rtl"}
+::: hadith
+عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ العَاصِ، يَقُولُ: قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: «إِنَّ اللَّهَ سَيُخَلِّصُ رَجُلًا مِنْ أُمَّتِي عَلَى رُءُوسِ الخَلَائِقِ يَوْمَ القِيَامَةِ، فَيَنْشُرُ عَلَيْهِ تِسْعَةً وَتِسْعِينَ سِجِلًّا، كُلُّ سِجِلٍّ مِثْلُ مَدِّ البَصَرِ، ثُمَّ يَقُولُ: أَتُنْكِرُ مِنْ هَذَا شَيْئًا؟ أَظَلَمَكَ كَتَبَتِي الحَافِظُونَ؟ فَيَقُولُ: لَا يَا رَبِّ، فَيَقُولُ: أَفَلَكَ عُذْرٌ؟ فَقَالَ: لَا يَا رَبِّ، فَيَقُولُ: بَلَى إِنَّ لَكَ عِنْدَنَا حَسَنَةً، وَإِنَّهُ لَا ظُلْمَ عَلَيْكَ اليَوْمَ، فَتَخْرُجُ بِطَاقَةٌ فِيهَا: أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، فَيَقُولُ: احْضُرْ وَزْنَكَ، فَيَقُولُ: يَا رَبِّ مَا هَذِهِ البِطَاقَةُ مَعَ هَذِهِ السِّجِلَّاتِ؟! فَقَالَ: فَإِنَّكَ لَا تُظْلَمُ»، قَالَ: «فَتُوضَعُ السِّجِلَّاتُ فِي كَفَّةٍ وَالبِطَاقَةُ فِي كَفَّةٍ، فَطَاشَتِ السِّجِلَّاتُ وَثَقُلَتِ البِطَاقَةُ، وَلَا يَثْقُلُ مَعَ اسْمِ اللَّهِ شَيْءٌ».
 
-ʿAbdullāh ibn ʿAmr [p-him]{.hon} reported that the
-Messenger of Allāh [pbuh]{.hon} said, "Allāh will bring forward a man
-from my Ummah before all of creation on the Day of Resurrection. He will
-spread out for him ninety-nine scrolls (of his sins), each scroll
-stretching as far as the eye can see. Allāh will ask, 'Do you deny any
-of this? Have My recording angels wronged you?' The man will reply, 'No,
-my Lord.' Allāh will say, 'Indeed, you have a good deed with Us, and
-today you will not be wronged.'
+ʿAbdullāh ibn ʿAmr [p-him]{.hon} reported that the Messenger of Allāh
+[pbuh]{.hon} said, "Allāh will bring forward a man from my Ummah before all of
+creation on the Day of Resurrection. He will spread out for him ninety-nine
+scrolls (of his sins), each scroll stretching as far as the eye can see. Allāh
+will ask, 'Do you deny any of this? Have My recording angels wronged you?' The
+man will reply, 'No, my Lord.' Allāh will say, 'Indeed, you have a good deed
+with Us, and today you will not be wronged.'
 
-Then, a card (biṭāqah) will be brought forth, written on it, 'Ashhadu an
-lā ilāha illa Allāh, wa anna Muḥammadan ʿabduhu wa rasūluhu.' Allāh will
-command, 'Weigh your deeds.' The man will say, 'O my Lord, what is this
-card compared to these scrolls?' Allāh will say, 'You will not be
-wronged.' Then the scrolls will be placed in one pan of the scale and
-the card in the other, and the scrolls will be light while the card will
-be heavy. Nothing is heavier than the Name of Allāh."
+Then, a card (biṭāqah) will be brought forth, written on it, 'Ashhadu an lā
+ilāha illa Allāh, wa anna Muḥammadan ʿabduhu wa rasūluhu.' Allāh will command,
+'Weigh your deeds.' The man will say, 'O my Lord, what is this card compared to
+these scrolls?' Allāh will say, 'You will not be wronged.' Then the scrolls will
+be placed in one pan of the scale and the card in the other, and the scrolls
+will be light while the card will be heavy. Nothing is heavier than the Name of
+Allāh."[-@abuesa16, vol. 3, p. 526, #2842]
+:::
 
-**Source:** Jāmiʿ At-Tirmidhī, 2639
 
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī
-
-Imam Aḥmad ibn Ḥanbal [m-him]{.hon} was asked, "What is the
-easiest deed that can outweigh a lifetime of sins?" He replied, "Lā
-ilāha illa Allāh --- if it is said sincerely, nothing equals it."
-\[Kitāb al-Zuhd\]
+<!-- Imam Aḥmad ibn Ḥanbal [m-him]{.hon} was asked, "What is the easiest deed that
+can outweigh a lifetime of sins?" He replied, "Lā ilāha illa Allāh --- if it is
+said sincerely, nothing equals it." \[Kitāb al-Zuhd\] -->
