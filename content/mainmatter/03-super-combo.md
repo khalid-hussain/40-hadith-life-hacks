@@ -48,14 +48,20 @@ are seven whom Allāh will shade in His shade on the Day when there is no shade
 except His shade:
 
 1.  A just ruler,
+
 2.  A youth who grows up in the worship of Allāh,
+
 3.  A man whose heart is attached to the masjid,
+
 4.  Two people who love each other for the sake of Allāh, meeting and
     parting upon that,
+
 5.  A man who is called by a woman of status and beauty, but he says,
     'Indeed, I fear Allāh,'
+
 6.  A man who gives charity and conceals it so that his left hand does
     not know what his right hand gives,
+
 7.  And a man who remembers Allāh in solitude, and his eyes overflow with
     tears."[-@bukhari, vol. 1, pp. 357--8, #660; -@muslim, vol. 3, pp. 219--20,
     #1044]

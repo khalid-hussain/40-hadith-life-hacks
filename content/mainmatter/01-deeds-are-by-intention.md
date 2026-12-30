@@ -15,11 +15,11 @@ This *ḥadīth* was recorded by Imam al-Bukhārī and Imam Muslim in their
 respective collections of authentic *aḥādīth*. It is an *muttafiq ʿalayh*
 (agreed-upon) *ḥadīth*, meaning it is of the highest level of authenticity.
 
-Imam Ibn Ḥajar al-ʿAsqalānī \BM_HIM quoted Imam al-Bukhārī \BM_HIM who said,
-“There is nothing in the narrations of the Prophet \BPBUH more comprehensive,
-richer in meaning, or more plentiful in benefit than this *ḥadīth*.” Imam
-al-Bukhārī mentions this *ḥadīth* seven times in his *Ṣaḥīḥ*.[-@fath13, vol. 1,
-pp. 17--8]
+Imam Ibn Ḥajar al-ʿAsqalānī [m-him]{.hon} quoted Imam al-Bukhārī [m-him]{.hon}
+who said, “There is nothing in the narrations of the Prophet \BPBUH more
+comprehensive, richer in meaning, or more plentiful in benefit than this
+*ḥadīth*.” Imam al-Bukhārī mentions this *ḥadīth* seven times in his
+*Ṣaḥīḥ*.[-@fath13, vol. 1, pp. 17--8]
 
 This is to show the importance of intention. Any action that is done
 needs to have an intention behind it. Without the proper intention, no
@@ -40,21 +40,28 @@ through eating, to gain strength to obey Allāh Most High, thereby making his
 eating itself an act of obedience, rather than eating merely for
 pleasure."[-@mukhtasarminhaj, p. 71]
 
+<!-- ويتضمن ذلك أن الإنسان إذا فعل شيئًا أصله على الإباحة وقصد به وجه الله تعالى يثاب
+عليه، وذلك كالأكل بنية التقوي على طاعة الله، والنوم للاستراحة ليقوم إلى العبادة
+نشيطًا، والاستمتاع بزوجته وجاريته ليكف نفسه وبصره ونحوهما عن الحرام، وليقضي
+حقها، وليحصل ولدًا صالحًا، وهذا معنى قوله: «وفي بضع أحدكم صدقة». -->
 
-<!-- Imam Nawawi Sharh Muslim -->
-<!--
-ويتضمن ذلك أن الإنسان إذا فعل شيئًا أصله على الإباحة وقصد به وجه الله تعالى يثاب عليه، وذلك كالأكل بنية التقوي على طاعة الله، والنوم للاستراحة ليقوم إلى العبادة نشيطًا، والاستمتاع بزوجته وجاريته ليكف نفسه وبصره ونحوهما عن الحرام، وليقضي حقها، وليحصل ولدًا صالحًا، وهذا معنى قوله: «وفي بضع أحدكم صدقة».
--->
-
+<!-- TODO Consider adding this in -->
+<!-- Imam al-Nawawī [m-him]{.hon} said, “...This also means that whenever a person
+does something that is permissible in itself, but does so seeking the pleasure
+of Allāh, he is rewarded for it. Examples include eating with the intention of
+gaining strength to obey Allāh; sleeping in order to rest and wake up refreshed
+for worship; and enjoying intimacy with one’s wife or concubine in order to
+guard oneself, one’s gaze, and the like from what is unlawful, fulfil her
+rights, and beget a righteous child....”[-@sharhmuslim_nawawi, vol. 11, p. 78] -->
 
 <!-- TODO ref unclear, amalgamation of quotes -->
-Imam al-Ghazzālī [m-him]{.hon} beautifully said, "A wise person is the one who
+<!-- Imam al-Ghazzālī [m-him]{.hon} beautifully said, "A wise person is the one who
 multiplies his rewards through simple means. If you must eat, do so with the
 intention of gaining strength to worship Allāh. If you must sleep, do so with
 the intention of resting for the sake of performing good deeds. Thus, even the
-mundane becomes worship." \[Ihya 'Ulum al-Din\]
+mundane becomes worship." \[Ihya 'Ulum al-Din\] -->
 
-<!-- TODO ref unclear -->
+<!-- TODO ref unclear. I couldn't find it. -->
 <!-- Imam Ibn Qudāmah [m-him]{.hon} said, "A wise believer finds ways to earn rewards
 while doing what he would do anyway. He sleeps with the intention of gaining
 strength for worship. He eats with the intention of thanking Allāh. In this way,
@@ -77,9 +84,7 @@ Jābir ibn ʿAbdillāh [p-him]{.hon} reported, "We were with the Prophet
 with you wherever you march and whichever valley you cross. They have not joined
 you in person because of their illness.'"
 
-In another narration, he said, "They share the reward with you."[-@bukhari, vol.
-3, p. 27, #2838, #2839; vol. 3, p. 705, #4423; -@muslim, vol. 5, pp. 235--6,
-#1964, #1964/1; the wording is the latter's.]
+In another narration, he said, "They share the reward with you."[-@bukhari, vol. 3, p. 27, #2838, #2839; -@bukhari, vol. 3, p. 705, #4423; -@muslim, vol. 5, pp. 235--6, #1964, #1964/1. The wording is the latter's.]
 :::
 
 

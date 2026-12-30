@@ -1,17 +1,14 @@
 
 # Ḥadīth 8 \| Praying at Home
 
-<!-- TODO Suggested changing -->
+<!-- TODO Change hadith. Waiting for Zahid -->
 
-[قَالَ رَسُولُ اللَّهِ ﷺ: \"صَلَاةُ الرَّجُلِ التَّطَوُّعَ حَيْثُ لَا يَرَاهُ النَّاسُ تَعْدِلُ صَلَاتَهُ عَلَی
-أَعْيُنِ النَّاسِ خَمْسًا وَعِشْرِينَ.\"]{dir="rtl"}
-
-The Prophet [pbuh]{.hon} said, "A man's voluntary prayer, where
-people do not see him, is twenty-five times as equal as that which he
-performs publicly."
+The Prophet [pbuh]{.hon} said, "A man's voluntary prayer, where people do not
+see him, is twenty-five times as equal as that which he performs publicly."
 
 **Source:** Musnad Abū Yaʿlā, 3821
 **Grade:** Ṣaḥīḥ
+
 
 ## Supporting Narrations {.unnumbered}
 

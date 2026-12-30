@@ -11,7 +11,9 @@
 
 Abū Hurayrah [p-him]{.hon} narrated that the Messenger of Allāh [pbuh]{.hon}
 said, "Whoever says,
+:::
 
+::: hadith
 لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
 
 _Lā ilāha illa Allāh waḥdahu lā sharīka lah, lahu al-mulku wa lahu al-ḥamdu
@@ -26,8 +28,8 @@ Shayṭān that day until evening. No one will come with something better than w
 he has done, except a person who does more than this."[-@bukhari, vol. 3, p.
 214, #3293]
 :::
-<!-- Version that mentions 10 times only: [-@muslim, vol. 7, p. 60, #2791] -->
 
+<!-- Version that mentions 10 times only: [-@muslim, vol. 7, p. 60, #2791] -->
 
 [وَقَالَ: \"مَنْ قَالَ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، فِي يَوْمٍ مِائَةَ مَرَّةٍ، حُطَّتْ عَنْهُ خَطَايَاهُ وَإِنْ
 كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ.\"]{dir="rtl"}
@@ -35,6 +37,7 @@ he has done, except a person who does more than this."[-@bukhari, vol. 3, p.
 
 He [pbuh]{.hon} also said, "Whoever says,
 
+::: arabic-quote
 سُبْحَانَ اللَّهِ وَبِحَمْدِهِ
 
 _Subḥānallāhi wa biḥamdih_
@@ -42,6 +45,7 @@ _Subḥānallāhi wa biḥamdih_
 'Glory is to Allāh, and all praise is due to Him,' [one hundred]{.smallcaps}
 times in a day, his sins will be erased even if they are like the foam of the
 sea."[-@bukhari, vol. 3, p. 214, #6405]
+:::
 
 <!-- Both Zikrs in one hadith: [-@muslim, vol. 7, p. 59, #2789] -->
 

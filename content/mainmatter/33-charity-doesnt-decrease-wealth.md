@@ -34,16 +34,22 @@ p. 502, #2591]
 
 
 
-
-The Angels make Duʿāʾ for you
-
-<!-- TODO Try a ChatGPT translation -->
-
 ::: hadith
 عَنْ أَبِي هُرَيْرَةَ رضي الله عنه: أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ: «مَا مِنْ يَوْمٍ يُصْبِحُ الْعِبَادُ فِيهِ، إِلَّا مَلَكَانِ يَنْزِلَانِ، فَيَقُولُ أَحَدُهُمَا: اللَّهُمَّ أَعْطِ مُنْفِقًا خَلَفًا، وَيَقُولُ الْآخَرُ: اللَّهُمَّ أَعْطِ مُمْسِكًا تَلَفًا».
 
 Abū Hurayrah [p-him]{.hon} reported that the Prophet [pbuh]{.hon} said, "Two
-angels descend every day that dawns on my slaves. One of them says, 'O Allāh!
-Compensate the person who gives,' while the other one says, 'O Allāh! Ruin the
-one who withholds.'"[-@bukhari, vol. 2, p. 24, #1442]
+angels descend every day that dawns on my slaves. One of them says, 'O Allāh,
+compensate those who spend (in charity) with something better.’ The other says,
+'O Allāh, brin ruin upon those who withold their wealth.'"[-@bukhari, vol. 2, p.
+24, #1442]
 :::
+
+<!-- OLD TRANLSATION -->
+<!-- "Two angels descend every day that dawns on my slaves. One of them says, 'O
+Allāh! Compensate the person who gives,' while the other one says, 'O Allāh!
+Ruin the one who withholds.'" -->
+
+<!-- CHATGPT TRANSLATION -->
+<!-- “Every morning, two angels descend. One of them says, ‘O Allāh, compensate those
+who spend (in charity) with something better.’ The other says, ‘O Allāh, bring
+ruin upon those who withhold their wealth.’” -->

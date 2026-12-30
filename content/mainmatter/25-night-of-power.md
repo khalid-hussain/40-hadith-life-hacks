@@ -40,7 +40,7 @@ Saʿīd ibn al-Musayyib [m-him]{.hon} said, "Whoever is present for Maghrib and
 ...ʿĀʾishah [p-her]{.hon} said to the Prophet [pbuh]{.hon}, "If I come upon
 Laylat al-Qadr, what should I say?" He replied,
 
-::: arabic
+::: arabic-quote
 اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي
 
 _Allāhumma innaka ʿafuwwun tuḥibbu al-ʿafwa faʿfu ʿannī_.

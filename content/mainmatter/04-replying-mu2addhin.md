@@ -8,7 +8,9 @@
 Saʿd ibn Abī Waqqāṣ [p-him]{.hon} reported that the Messenger of Allāh
 [pbuh]{.hon} said, "Whoever who says upon hearing _muʾadhdhin_ (caller to
 prayer),
+:::
 
+::: hadith
 أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ رَضِيتُ بِاللَّهِ رَبًّا وَبِمُحَمَّدٍ رَسُولاً وَبِالإِسْلاَمِ دِينًا.
 
 Ashhadu an lā ilāha illā Allāh waḥdahu lā sharīka lahu, wa anna Muḥammadan
@@ -41,21 +43,20 @@ Messenger of Allāh?" He [pbuh]{.hon} replied, "Jihād in the path of Allāh, Ji
 in the path of Allāh."[-@muslim, vol. 5, p. 210, #1935]
 :::
 
-
-<!-- TODO come back to this later. -->
 In another narration, the Messenger of Allāh [pbuh]{.hon} said, "Whoever says in
 the morning:
 
-[رضيتُ باللهِ ربًّا، وبالإسلامِ دينًا، وبمحمدٍ نبيًّا]{dir="rtl"}
+::: arabic-quote
+رضيتُ باللهِ ربًّا، وبالإسلامِ دينًا، وبمحمدٍ نبيًّا
 
-*Raḍītu billāhi Rabban, wa bil-Islāmi dīnan, wa bi-Muḥammadin nabiyyan.*
+Raḍītu billāhi Rabban, wa bil-Islāmi dīnan, wa bi-Muḥammadin nabiyyan.
 
 'I am pleased with Allāh as my Lord, with Islam as my religion, and with
-Muhammad [pbuh]{.hon} as my Prophet' --- then I am the guarantor who will take
-him by the hand until I admit him into Jannah."
+Muhammad as my Prophet,'
+:::
 
-**Source:** al-Muʿjam al-Awsaṭ
-**Grade:** Ṣaḥīḥ by Shaykh al-Albānī.
+...then I am the guarantor who will take him by the hand until I admit him into
+Jannah."[-@mu3jam_kabir_taymiyah, vol. 20, p. 355, #838]
 
 
 

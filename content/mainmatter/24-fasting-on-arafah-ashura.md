@@ -1,19 +1,22 @@
 
 # Ḥadīth 24 \| Fasting on the Day of ʿArafah and ʿĀshūrāʾ
 
-<!-- TODO Fix translation of the ff -->
-
 ::: hadith
 عَنْ أَبِي قَتَادَةَ قَالَ: قَالَ رَسُولُ اللهِ صلى الله عليه وسلم: «...صِيَامُ يَوْمِ عَرَفَةَ أَحْتَسِبُ عَلَى اللهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ، وَالسَّنَةَ الَّتِي بَعْدَهُ، وَصِيَامُ يَوْمِ عَاشُورَاءَ أَحْتَسِبُ عَلَى اللهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ».
 
-Abū Qatādah [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon} was
+Abū Qatādah [p-him] reported that the Messenger of Allāh [pbuh]{.hon} said,
+“Fasting on the Day of ʿArafah, I hope, will expiate the sins of the preceding
+year and the following year. And fasting on the Day of ʿĀshūrāʾ, I hope, will
+expiate the sins of the preceding year.”[-@muslim, vol. 3, pp. 373--4, #1184]
+:::
+
+<!-- OLD TRANSLATION -->
+<!-- Abū Qatādah [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon} was
 asked about fasting the day of ʿArafah and he said, "It will expiate the sins of
 the previous and upcoming years."
 
 Then, the Prophet was asked about fasting on the day of ʿĀshūrāʾ, and he said,
-"It will expiate the sins of the past year."[-@muslim, vol. 3, pp. 373--4,
-#1184]
-:::
+"It will expiate the sins of the past year." -->
 
 <!-- NEW TRANSLATION -->
 <!-- Abū Qatādah reported that the Messenger of Allah ﷺ said, “Fasting on the Day of ʿArafah, I hope, will expiate the sins of the preceding year and the following year. Fasting on the Day of ʿĀshūrāʾ, I hope, will expiate the sins of the preceding year.” -->

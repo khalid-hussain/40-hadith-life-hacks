@@ -30,11 +30,11 @@ Allāh Says:
 And We have not sent you, (O Prophet), except as a Mercy to the worlds.
 :::
 
-<!-- TODO can't find ref -->
-Imam Ibn al-Qayyim [m-him]{.hon} said, "If Allāh wanted to Punish His creation,
+<!-- TODO can't find ref; probably Bukhari, vol. 6, pp. 357-8, #7416 -->
+<!-- Imam Ibn al-Qayyim [m-him]{.hon} said, "If Allāh wanted to Punish His creation,
 He would not have Sent them Prophets. The very fact that He Sent messengers,
 Revealed books, and Showed the paths of forgiveness and repentance proves that
-He wants to Grant them mercy, not punishment." \[Tareeq al-Hijratayn\]
+He wants to Grant them mercy, not punishment." \[Tareeq al-Hijratayn\] -->
 
 This mercy extends to every aspect of our lives---our worship, our daily
 actions, our struggles, and even our sins. The Prophet [pbuh]{.hon}, sent as a
@@ -232,7 +232,7 @@ As you progress through this book, you will find a mention of the Prophet
 salutations upon the Prophet [pbuh]{.hon} whenever you read his name. The
 Prophet [pbuh]{.hon} said, "Whoever sends blessings upon me once, Allāh will
 send blessings upon him tenfold, erase ten misdeeds from him, and raise him ten
-degrees in status."[-@@nasaiis, vol. 3, p. 93, #1313] This is why our Shaykh Dr.
+degrees in status."[-@nasaiis, vol. 3, p. 93, #1313] This is why our Shaykh Dr.
 Ibrahim Nuhu [m-him]{.hon} advises us, "A student of knowledge can forget
 anything, but should never forget sending salutations upon the Prophet
 [pbuh]{.hon} whenever and wherever his name is read or mentioned."
@@ -250,7 +250,7 @@ religion by the hands of a wicked man.
 I close this introduction with two deep statements from Imam Ibn al-Qayyim that
 we should reflect on, “Knowledge and action are twins, and their mother is high
 aspiration. Ignorance and idleness are twins, and their mother is a preference
-for laziness,”[-@@bada2i3_fawaid, vol. 3, p. 1206] and "How many a reward has
+for laziness,”[-@bada2i3_fawaid, vol. 3, p. 1206] and "How many a reward has
 come racing toward you, but then stopped at the door; for the doors responding
 back were: 'I will', 'Perhaps', and 'Maybe' (do good deeds)."[-@fawaid, p. 88]
 

@@ -2,7 +2,8 @@
 title: 40 Aḥādīth with Immense Rewards
 author: Mohammad Zahid ibn Tariq al-Nagrami
 lang: en-US
-reference-section-title: Bibliography
+reference-section-title: Bibliography'
+timestamp: true
 # Leave out `date:` and the build fills in the build time.
 template:
   edition: draft          # draft | final

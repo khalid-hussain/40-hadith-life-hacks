@@ -59,13 +59,12 @@ Abū Masʿūd [p-him]{.hon} reported that the Messenger of Allāh [pbuh]{.hon} s
 suffice him."[-@bukhari, vol. 4, pp. 364--5, #5008--9]
 :::
 
-
-<!-- TODO Nawawi Sharh: add missing reference -->
-Imām an-Nawawī said, "It is said that the meaning of 'they will suffice him' is
+Imam an-Nawawī said, "It is said that the meaning of 'they will suffice him' is
 as abundant (in reward) as night prayer (_qiyām al-layl_), it is also said that
 it is sufficient (in protection) against Shayṭān, and it is also said that it is
 sufficient (in protection) against calamities, and it is likely that it is
-sufficient (and equivalent) enough to encompass all these things."\[Sharḥ Ṣaḥīḥ Muslim\]
+sufficient (and equivalent) enough to encompass all these
+things."[-@sharhmuslim_nawawi, vol. 6, pp. 91--2]
 
 
 

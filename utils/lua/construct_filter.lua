@@ -124,10 +124,11 @@ local HIGHLIGHT_STYLES = {
   c3 = "Highlight C3",
   c4 = "Highlight C4",
   warn = "Highlight Warn",
+  ita = "In-text Arabic"
 }
 
 local DIV_CONSTRUCTS = { ayah = true, hadith = true, ["arabic-quote"] = true, trans = true, signature = true }
-local SPAN_CONSTRUCTS = { hon = true, q = true, note = true, c1 = true, c2 = true, c3 = true, c4 = true, warn = true }
+local SPAN_CONSTRUCTS = { hon = true, q = true, note = true, c1 = true, c2 = true, c3 = true, c4 = true, warn = true, ita = true }
 local BUILTIN_CLASSES = { smallcaps = true, underline = true, mark = true, unnumbered = true, unlisted = true }
 
 local KNOWN_CLASS_NAMES = {}
